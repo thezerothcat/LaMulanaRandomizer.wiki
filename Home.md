@@ -1,6 +1,7 @@
 Welcome to the La-Mulana Randomizer wiki!
 
 Latest release: https://github.com/thezerothcat/LaMulanaRandomizer/releases
+
 Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
 
 ### Please read:

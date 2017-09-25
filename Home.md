@@ -1,1 +1,21 @@
 Welcome to the La-Mulana Randomizer wiki!
+
+Latest release: https://github.com/thezerothcat/LaMulanaRandomizer/releases
+Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
+
+It's strongly recommended to read the Randomizer Info page (see sidebar) before playing the randomizer.
+
+If you think you're stuck/softlocked, please check the [Events FAQ](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Events-FAQ) and/or [Unusual Interactions](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Unusual-Interactions) pages for some things you may not have considered.
+
+### How to use:
+When using the UI jar for the first time, MAKE SURE you have clean, non-modified copies of script.rcd and script_code.dat in your La-Mulana directory! Failure to do so often results in unwinnable seeds.
+
+The jar can be run from anywhere, and will look for common Windows install paths for La-Mulana. If it doesn't find a correct install path, you can fill yours in.
+
+The jar will look for files called script.rcd.bak and script_code.dat.bak in the current directory. If files are not found, backup copies will be created from your La-Mulana directory, so you'll want to make sure those are unmodified the first time you run the jar. If the script.rcd file is found to be modified, the program will write a warning to the log file and exit.
+
+There are a few configurations available in the UI. Once things are configured to your liking, click on the Apply button. At this point, a subdirectory will be created for the current seed number containing files for the randomized game, which will automatically be copied into your La-Mulana directory. Additonal files will also be created: items.txt and shops.txt (spoiler logs for the seed), and excluded_items.txt (list of items considered out of reach, if allowing some items to remain inaccessible)
+
+Keep in mind that the randomizer may take some time to generate a seed (some settings may lead to faster/slower generation). You'll see it automatically update the seed number entry with a new number when it's finished.
+
+If you want to play the non-randomized game, there's a Restore button in the UI which should copy the backup files back into your La-Mulana directory.

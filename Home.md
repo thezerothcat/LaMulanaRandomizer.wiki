@@ -1,4 +1,4 @@
-Welcome to the La-Mulana Randomizer wiki!
+## La-Mulana Randomizer
 
 Latest release: https://github.com/thezerothcat/LaMulanaRandomizer/releases
 

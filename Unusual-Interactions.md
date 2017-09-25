@@ -1,0 +1,20 @@
+This page is for lesser-known things the randomizer might expect you to do.
+
+### Bombable wall in Graveyard of the Giants
+The wall that separates the two sides of Graveyard of the Giants can be broken from the left side if you have Bombs as well as the Ring.
+
+### Woman Statue chest with Feather
+You can knock over the pillar in Chamber of Birth with only Feather. It's based on how much time you spend near the top of the pillar, so you need to delay your second jump a bit.
+
+### Pazuzu with Feather
+You can reach Pazuzu with Feather but no Grapple Claw if you time the cycles correctly.
+
+### Axe with Feather
+You can reach the boulder in the Axe room with Feather but no Hermes' Boots. Jumping into the walls lets you regain control over your direction, so you can move forward and continue gaining height.
+
+### Axe with Grapple Claw and Shuriken
+With Grapple Claw but no Hermes' Boots, you can get far enough up in the Axe room to throw Shurikens at the boulder.
+
+### Spring in the Sky without Scalesphere
+Everything in the area can be done on 32hp, although you may need an hp refill to take on the fish.
+

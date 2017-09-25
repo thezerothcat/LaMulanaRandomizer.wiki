@@ -5,7 +5,7 @@ Latest release: https://github.com/thezerothcat/LaMulanaRandomizer/releases
 Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
 
 ### Please read:
-It's strongly recommended to read the [Randomizer Info](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Randomizer-Info) page (see sidebar) before playing the randomizer.
+It's strongly recommended to read the [Randomizer Info](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Randomizer-Info) page before playing the randomizer.
 
 If you think you're stuck/softlocked, please check the [Events FAQ](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Events-FAQ) and/or [Unusual Interactions](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Unusual-Interactions) pages for some things you may not have considered.
 

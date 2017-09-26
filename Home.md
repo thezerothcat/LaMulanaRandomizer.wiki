@@ -7,7 +7,7 @@ Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
 ### Please read:
 It's strongly recommended to read the [Randomizer Info](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Randomizer-Info) page before playing the randomizer.
 
-If you think you're stuck/softlocked, please check the [Events FAQ](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Events-FAQ) and/or [Unusual Interactions](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Unusual-Interactions) pages for some things you may not have considered.
+If you think you're stuck/softlocked, please check the [Game Events FAQ](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Game-Events-FAQ) and/or [Unusual Interactions](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Unusual-Interactions) pages for some things you may not have considered.
 
 ### How to use:
 When using the UI jar for the first time, MAKE SURE you have clean, non-modified copies of script.rcd and script_code.dat in your La-Mulana directory! Failure to do so often results in unwinnable seeds.

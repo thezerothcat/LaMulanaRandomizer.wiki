@@ -17,5 +17,4 @@ Things that might happen someday, but probably not any time soon:
 Things that probably won't be added for a while, if ever:
 * Tablet randomization
 * Music randomization
-* Random mantras
 * Random medicine

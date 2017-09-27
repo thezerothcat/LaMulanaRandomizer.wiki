@@ -18,3 +18,4 @@ Things that probably won't be added for a while, if ever:
 * Tablet randomization
 * Music randomization
 * Random medicine
+* Random Maternity Statue

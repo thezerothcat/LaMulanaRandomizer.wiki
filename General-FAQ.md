@@ -1,6 +1,8 @@
 ### What does the randomizer do?
 It randomizes most of the item locations in the game, and depending on configuration, it can also randomize shop inventories and exchange some coin chests and item chests.
 
+Things that are _not_ randomized include Medicine, Maternity Statue, and the coin chest that's accessible only during the escape. Provocative Bathing Suit is only partially randomized.
+
 ### Are softlocks possible?
 The randomizer does its best to prevent softlocks, but sometimes coding mistakes are made and softlocks happen. When they do happen, they'll be patched as soon as possible, so if you discover a softlock situation, please report it!
 

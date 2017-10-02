@@ -1,4 +1,4 @@
-A listing of which seals are used where.
+A list of which seals are used where.
 
 ### Origin Seal
 * Shop in Spring in the Sky

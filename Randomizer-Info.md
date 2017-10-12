@@ -6,6 +6,9 @@ The randomizer does not expect you to fail the Chain Whip, Flail Whip, or Angel 
 ### Backup doors
 A door has been added to allow access to the old Spring in the Sky shop after transforming it. Another door has been added to the bottom of Endless Corridor to allow access to the original Shrine of the Mother after defeating all 8 guardians (still requires doing the puzzle to enter the Shrine).
 
+### Cog of the Soul
+You can use the Cog of the Soul in front of the tablet in Gate of Illusion at any time, but you'll still need to solve the fairy's puzzles to unlock the chest.
+
 ### Xelpud conversations
 Xelpud has conversations based on collecting Talisman and Diary, but you are no longer required to equip the item. Xelpud will no longer disappear from his tent after having the conversation for the Diary puzzle.
 
@@ -17,6 +20,9 @@ If your Mulana Talisman is replaced by Talisman or Diary, you can get Mulana Tal
 
 ### Treasures/Anchor
 Only one of these is visible in your inventory at a time, but collecting one doesn't overwrite the other, so you can still pick up your Treasures-reward.
+
+### Reciting mantras
+All mantra tablets can spawn as soon as you've spoken to Philosopher Giltoriyo of Spring in the Sky. For VIY, the snake statue becomes breakable, and placing a weight on the pedestal behind it will unlock the mantra tablet as usual. You'll still need to learn La-Mulanese before you can read the tablets. Mantras can be recited in any order, so you can get an early start on mantras if you find the necessary items.
 
 ### Buying subweapons
 It's possible to purchase actual subweapons from shops. They look the same as ammo for the subweapon, but are not sold out.

@@ -1,4 +1,4 @@
-Some things can only be broken with specific weapons. Here are some of the common ones that people ask about.
+Some things can only be broken with specific weapons. Here are some of the more unusual ones. If it's not on this list, it probably requires Bombs or can be broken by any weapon that can hit it.
 
 ### Temple of Moonlight: coin chest wall
 Breakable by any subweapon that can hit from the right (no Earth Spear, no Flare Gun).

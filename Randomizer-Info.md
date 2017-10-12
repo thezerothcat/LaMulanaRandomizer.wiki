@@ -6,7 +6,7 @@ The randomizer does not expect you to fail the Chain Whip, Flail Whip, or Angel 
 ### Backup doors
 A door has been added to allow access to the old Spring in the Sky shop after transforming it. Another door has been added to the bottom of Endless Corridor to allow access to the original Shrine of the Mother after defeating all 8 guardians (still requires doing the puzzle to enter the Shrine).
 
-### Cog of the Soul
+### Activating mudmen
 You can use the Cog of the Soul in front of the tablet in Gate of Illusion at any time, but you'll still need to solve the fairy's puzzles to unlock the chest.
 
 ### Xelpud conversations

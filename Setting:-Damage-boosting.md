@@ -18,5 +18,8 @@ You can damage boost off the projectile-firing enemy on the screen to cross the 
 ### Mirai: Bomb Jump (Item)
 The chest in Graveyard of the Giants can be reached with knockback from bombs, but you have to time it so you can jump through the spikes and then use the bomb afterward. The randomizer currently won't expect you to do this without deathv.exe and move.exe softwares to extend the window for invincibility and make timing the jump easier.
 
+### Dimensional Corridor: Bomb Jump (Item)
+In the room in Twin Labyrinths where you enter Dimensional Corridor, you can jump from the door, turn around, and use a bomb to damage-boost yourself onto the statue. From there, it's an easy jump to the Dimensional Corridor platform. Once inside, you can do another bomb jump to reach the upper section.
+
 ### Dimensional Corridor Sacred Orb chest (Enemy)
 If you don't/can't collect the chest before defeating the miniboss, the randomizer can expect you to damage-boost off the gargoyle enemy if you've enabled the setting.

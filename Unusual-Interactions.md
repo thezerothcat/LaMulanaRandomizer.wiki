@@ -18,3 +18,5 @@ With Grapple Claw but no Hermes' Boots, you can get far enough up in the Axe roo
 ### Spring in the Sky without Scalesphere
 Everything in the area can be done on 32hp, although you may need an hp refill to take on the fish.
 
+### Tiamat's children without Helmet
+One of the minibosses in Dimensional Corridor is in a room with waterfalls. If you enter the room via the ladder on the right, you can spawn the miniboss, finish the fight with projectiles, and climb back up the ladder to leave.

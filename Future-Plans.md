@@ -1,7 +1,7 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
 Things I'm thinking about doing:
-* Ability to replace some configurable items with empty chests (or possibly weights)
+* Configuration to restrict which random items can/can't be removed
 * Expansion of damage-boost settings/logic
 * More glitch options
 * Setting(s) to speed up playthroughs (depending on what's possible, maybe shorter/skipped mantras, no Xelpud revisit for Shrine pillar, forcing coins/maps to the top of Gate of Time, giving Yellow Medicine/Maternity Statue instead of Vessel/Woman Statue)
@@ -20,3 +20,4 @@ Things that probably won't be added for a while, if ever:
 * Music randomization
 * Random medicine
 * Random Maternity Statue
+* Random graphics

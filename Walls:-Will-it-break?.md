@@ -4,7 +4,7 @@ Some things can only be broken with specific weapons. Here are some of the more 
 Breakable by any subweapon that can hit from the right (no Earth Spear, no Flare Gun).
 
 ### Temple of Moonlight: face in Moon-Gazing Pit
-You can break the upper face using any subweapon, although there's no way to hit it with Earth Spears. The hitbox is around the lower part of the face, so if you have trouble, you're probably aiming too high.
+You can break the upper face using any subweapon, although there's no way to hit it with Earth Spears. The hitbox is around the lower part of the face, so if you have trouble, you're probably aiming too high. You may also need to be a small distance away from the face, especially if using Rolling Shurikens.
 
 ### Graveyard of the Giants: Silver Shield floor
 This one requires a main weapon that can hit floors below you, so you'll need Knife, Axe, or Katana.

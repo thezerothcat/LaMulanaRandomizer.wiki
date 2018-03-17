@@ -15,6 +15,7 @@ Things that might happen someday, but probably not any time soon:
 * Randomizing random NPC conversation doors with shops
 * Pot randomization
 * Ability for coins to be placed where floating items are (spawning a chest instead)
+* Random starting weapon
 
 Things that probably won't be added for a while, if ever:
 * Tablet randomization

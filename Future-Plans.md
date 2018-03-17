@@ -1,7 +1,7 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
 Upcoming features:
-* Fake Ankh Jewel/Sacred orb randomized with other floating items?
+* Fake Ankh Jewel/Sacred orb randomized with other floating items
 
 Things I'm thinking about doing:
 * Configuration to restrict which random items can/can't be removed

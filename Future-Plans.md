@@ -24,6 +24,7 @@ Things that probably won't be added for a while, if ever:
 * Random graphics
 
 Some QoL improvements that should be made:
+* Making the puzzles for Chain Whip/Flail Whip/Angel Shield/exit from Moonlight to Twin Labyrinths not possible to break permanently
 * Removing the first Fairy Queen conversation (since the Isis' Pendant ceiling is now always breakable)
 * Extra bomb ammo available somewhere (maybe adding a pot on the Surface?)
 * Only having to visit Xelpud once for the Shrine pillar chest

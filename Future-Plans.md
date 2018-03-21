@@ -1,8 +1,5 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
-Upcoming features:
-* Fake Ankh Jewel/Sacred orb randomized with other floating items
-
 Things I'm thinking about doing:
 * Configuration to restrict which random items can/can't be removed
 * Getting multiple items from Xelpud (race mode setting?)
@@ -25,3 +22,9 @@ Things that probably won't be added for a while, if ever:
 * Random medicine
 * Random Maternity Statue
 * Random graphics
+
+Some QoL improvements that should be made:
+* Removing the first Fairy Queen conversation (since the Isis' Pendant ceiling is now always breakable)
+* Extra bomb ammo available somewhere (maybe adding a pot on the Surface?)
+* Only having to visit Xelpud once for the Shrine pillar chest
+* Access to untrue Shrine from Extinction

@@ -1,6 +1,6 @@
 Items with this setting will be placed in locations that don't require any items to access.
 
-There are 6 coin chests, 9 shops, and 25 other item locations (chests, conversations, weapon cases, etc.) spread across Gate of Guidance, Mausoleum of the Giants, Temple of the Sun, Spring in the Sky, Inferno Cavern, Endless Corridor, Temple of Moonlight, and Twin Labyrinths.
+There are 6 coin chests, 9 shops, 2 trap item locations, and 25 other item locations (chests, conversations, weapon cases, etc.) spread across Gate of Guidance, Mausoleum of the Giants, Temple of the Sun, Spring in the Sky, Inferno Cavern, Endless Corridor, Temple of Moonlight, and Twin Labyrinths.
 
 ## Initially accessible locations by area:
 
@@ -48,7 +48,8 @@ There are 6 coin chests, 9 shops, and 25 other item locations (chests, conversat
 2. Flare Gun
 3. bunplus.com
 4. Ice Cape
-5. Shop
+5. Fake Sacred Orb
+6. Shop
 
 ### Endless Corridor
 1. Map
@@ -59,5 +60,6 @@ There are 6 coin chests, 9 shops, and 25 other item locations (chests, conversat
 
 ### Twin Labyrinths
 1. Coin chest below Zu's room
-2. Little Brother's shop
-3. Big Brother's shop
+2. Fake Ankh Jewel
+3. Little Brother's shop
+4. Big Brother's shop

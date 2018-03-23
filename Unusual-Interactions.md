@@ -20,3 +20,6 @@ Everything in the area can be done on 32hp, although you may need an hp refill t
 
 ### Tiamat's children without Helmet
 One of the minibosses in Dimensional Corridor is in a room with waterfalls. If you enter the room via the ladder on the right, you can spawn the miniboss, finish the fight with projectiles, and climb back up the ladder to leave.
+
+### Endless Corridor without alternate weapons
+You can kill the miniboss with many eyes using weapons that cause it to turn blue. Damage for those weapons is reduced, but the miniboss will eventually die.

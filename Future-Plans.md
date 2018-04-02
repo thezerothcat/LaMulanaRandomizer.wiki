@@ -1,5 +1,8 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
+Current project:
+* Randomized cursed chests
+
 Things I'm thinking about doing:
 * Configuration to restrict which random items can/can't be removed
 * Splitting the starting items (grail/boots/mirai) into separate toggles and removing the then-obsolete Surface randomization option for them.

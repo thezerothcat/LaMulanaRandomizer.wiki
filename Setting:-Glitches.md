@@ -45,6 +45,7 @@ If enabled, the randomizer may expect you to use raindrop:
 * To access the Philosopher's Ocarina chest without Feather (Maternity Statue is still required)
 * To access the lower part of Temple of Moonlight without going through Graveyard of the Giants or using Ellmac's door (by raindropping from inside the pyramid)
 * To access the right section of lower Temple of Moonlight without Birth Seal (there's a raindrop that will take you upward)
+* To access the upper part of Temple of Moonlight through Twin Labyrinths (raindrop against the right wall; after the third jump, hold right to not get zipped to the surface)
 * To access the shop in Tower of the Goddess without using Lamp of Time (there's a raindrop that will take you upward)
 * To access the right side of Graveyard of the Giants from Tower of the Goddess without Plane Model
 * To access the post-Viy part of Chamber of Extinction before defeating Viy

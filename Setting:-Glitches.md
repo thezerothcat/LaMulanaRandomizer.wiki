@@ -12,7 +12,6 @@ If enabled, the randomizer may expect you to use lamp glitch:
 * To access the Bronze Mirror chest without Origin Seal
 * To reach the dais in Gate of Illusion to lower the bridge and stop Chi You's sacrifices without Birth Seal
 * To access the Flail Whip room in Tower of the Goddess without speaking to the philosopher
-** If you have enabled Cat Pause but cannot read, you may need to combine the two glitches to get the item
 * To access the middle part of Gate of Illusion from above by dropping through the floor left of the grail tablet
 * To access the part of Inferno Cavern with Viy's ankh without going through Tower of Ruin
 * To access the lower part of Gate of Illusion from Graveyard of the Giants without Fruit of Eden (if damage boosting is enabled)
@@ -23,6 +22,7 @@ If enabled, the randomizer may expect you to use lamp glitch:
 * To access the Knife puzzle item and shop in Temple of the Sun
 * To access the Katana item without Twin Statue
 * To access the Earth Spear item without being able to reach the screen above and solve the puzzle normally
+* To access the Flail Whip item without being able to read (can be combined with Lamp Glitch if both are enabled)
 * To access the Angel Shield item without Dimensional Key chest without Origin Seal
 * To access the shop in Temple of Moonlight without Bombs
 * To access the Chamber of Birth grail point by jumping through the trap door

@@ -27,9 +27,8 @@ If enabled, the randomizer may expect you to use lamp glitch:
 * To access the shop in Temple of Moonlight without Bombs
 * To access the Chamber of Birth grail point by jumping through the trap door
 * To solve the puzzle to unlock the ladder in the lower part of Gate of Illusion without Anchor or damage boosting by jumping through the trap door
-* To move pots out of the way when no downward attack is available
-** Tower of Ruin Ankh Jewel chest
-** Tower of the Goddess coin chest on the screen with the exit to Graveyard of the Giants
+* To move pots out of the way to access the Tower of Ruin Ankh Jewel chest when no downward attack is available
+* To move pots out of the way to access the Tower of the Goddess coin chest on the screen with the exit to Graveyard of the Giants when no downward attack is available
 
 ### Raindrop
 Requires: Hermes' Boots, Grapple Claw

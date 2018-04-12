@@ -1,11 +1,10 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
 Current project:
-* Randomized cursed chests
+* QoL improvements
 
 Things I'm thinking about doing:
 * Configuration to restrict which random items can/can't be removed
-* Splitting the starting items (grail/boots/mirai) into separate toggles and removing the then-obsolete Surface randomization option for them.
 * Expansion of damage-boost settings/logic
 * More glitch options
 * Setting(s) to speed up playthroughs (depending on what's possible, maybe shorter/skipped mantras, no Xelpud revisit for Shrine pillar, forcing coins/maps to the top of Gate of Time, giving Yellow Medicine/Maternity Statue instead of Vessel/Woman Statue)

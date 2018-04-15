@@ -1,8 +1,5 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
-Current project:
-* QoL improvements
-
 Things I'm thinking about doing:
 * Configuration to restrict which random items can/can't be removed
 * Expansion of damage-boost settings/logic
@@ -24,9 +21,5 @@ Things that probably won't be added for a while, if ever:
 * Random graphics
 
 Some QoL improvements that should be made:
-* Making the puzzles for Flail Whip/Angel Shield/exit from Moonlight to Twin Labyrinths not possible to break permanently
-* Removing the first Fairy Queen conversation (since the Isis' Pendant ceiling is now always breakable)
-* Removing some excess Mulbruk conversations so you don't have to talk to her a million times to get your "Book of the Dead"
 * Extra bomb ammo available somewhere (maybe adding a pot on the Surface?)
 * Only having to visit Xelpud once for the Shrine pillar chest
-* Access to untrue Shrine from Extinction

@@ -24,6 +24,11 @@ It's possible to purchase actual subweapons from shops. They look the same as am
 ### Shrine of the Mother map
 The Shrine of the Mother map is the only map necessary to solve a puzzle in the randomizer. If you find this item in a shop, it will be called Shrine Map instead of just Map, and if you pick it up elsewhere, a shell horn sound will play (regardless of whether or not you've collected Shell Horn).
 
+### Err...not just once?
+If you fail the Chain Whip or Flail Whip puzzles, you should be granted another chance to solve them correctly if you leave the area and come back. The same applies for the passage between Temple of Moonlight and Twin Labyrinths.
+
+The ability to buy the Angel Shield from the shop in Graveyard of the Giants has been disabled. Instead, if all of Tiamat's children are dead, both weights can be placed, ensuring the puzzle can still be solved.
+
 ### Whip/Shield upgrades
 The best whip and shield are always the ones you keep. You won't lose your Flail Whip by picking up Chain Whip, and the fake Silver Shield can't replace your real one.
 

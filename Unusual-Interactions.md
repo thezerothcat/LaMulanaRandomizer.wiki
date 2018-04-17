@@ -23,3 +23,6 @@ One of the minibosses in Dimensional Corridor is in a room with waterfalls. If y
 
 ### Endless Corridor without alternate weapons
 You can kill the miniboss with many eyes using weapons that cause it to turn blue. Damage for those weapons is reduced, but the miniboss will eventually die.
+
+### Aim and shoot
+This puzzle has several alternate solutions. Aside from the traditional Shuriken, you can use Flare Gun from below or roll a Bomb through the gap. You can even hit the pot with a Chakram using a properly timed double jump, but you won't be able to recover your Chakram.

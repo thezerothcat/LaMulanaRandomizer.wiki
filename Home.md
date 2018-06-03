@@ -1,6 +1,6 @@
 # La-Mulana Randomizer
 
-Latest release: https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/1.31.0/randomizer-1.31.0.jar
+Latest release: https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/1.32.0/randomizer-1.32.0.jar
 
 Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
 

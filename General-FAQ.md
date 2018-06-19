@@ -1,7 +1,7 @@
 ### What does the randomizer do?
 It randomizes most of the item locations in the game, and depending on configuration, it can also randomize shop inventories and exchange some coin chests and item chests.
 
-Things that are _not_ randomized include Medicine, Maternity Statue, and the coin chest that's accessible only during the escape. Provocative Bathing Suit is only partially randomized.
+Things that are _not_ randomized include Medicine, Maternity Statue, and the coin chest that's accessible only during the escape.
 
 ### Does the randomizer work with (insert game version)?
 Testing focuses on 1.3 (speedrun version) and 1.6 (steam version), since those are the ones I have access to, but other versions may also work.

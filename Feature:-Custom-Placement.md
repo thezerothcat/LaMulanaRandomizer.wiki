@@ -23,7 +23,7 @@ It's also possible to declare the amount and price for a shop item. If only one 
 
 Keep in mind that Pistol Ammo is specified in clips, not bullets.
 
-## Location/Item Names
+#### Location/Item Names
 The randomizer should provide an error message if you use an invalid item or location name. The names used by the randomizer can be found in the following files:
 * https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/src/main/resources/lmr/randomizer/all/all_items.txt
 * https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/src/main/resources/lmr/randomizer/all/coin_chests.txt

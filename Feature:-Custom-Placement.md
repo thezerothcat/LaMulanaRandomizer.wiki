@@ -1,6 +1,6 @@
 Note: This feature is still a work in progress!
 
-By creating a file called custom-placement.txt in the folder where you run the randomizer jar, you can specify some of the item placement for the randomizer.
+By creating a file called custom-placement.txt in the folder where you run the randomizer jar, you can specify some item placement details for the randomizer.
 
 ### Placing Items
 > Map (Surface)=Pepper
@@ -15,16 +15,38 @@ Putting these lines in the file will cause the randomizer to place Pepper as the
 
 Shop inventories can also be determined. You'll need to indicate the name of the shop and which slot (numbered left to right). Use the name of the subweapon followed by " Ammo" if you want a shop to sell a specific type of subweapon ammo.
 
-### Removing Items
-> !Sacred Orb (Gate of Guidance)
+> Shop 7 (Graveyard) Item 1=Weights {20}
 
-will ensure that the Sacred Orb normally found in Gate of Guidance is treated as a removed item.
+> Shop 12 Alt (Spring) Item 3=Pistol Ammo {1, 400}
 
-### Location/Item Names
+It's also possible to declare the amount and price for a shop item. If only one number is specified, it will be the price, and the count will be the default for that item (5 for Weights, 2 for Chakram Ammo, 1 clip for Pistol Ammo, 10 for other subweapon ammo, and 1 for anything else).
+
+Keep in mind that Pistol Ammo is specified in clips, not bullets.
+
+## Location/Item Names
 The randomizer should provide an error message if you use an invalid item or location name. The names used by the randomizer can be found in the following files:
 * https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/src/main/resources/lmr/randomizer/all/all_items.txt
 * https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/src/main/resources/lmr/randomizer/all/coin_chests.txt
 * https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/src/main/resources/lmr/randomizer/all/shop_items.txt
 
+### Removing Items
+> !Sacred Orb (Gate of Guidance)
+
+will ensure that the Sacred Orb normally found in Gate of Guidance is treated as a removed item.
+
+### Cursing chests
+> Curse Coin: Guidance (Trap)
+
+will turn the coin chest below the trapdoor in Gate of Guidance into a cursed chest.
+
+Although the game normally only contains 4 cursed chests, custom placements ignore this count. Instead all chests declared cursed in the file will be cursed, and no additional random cursed chests will be added.
+
+### Trap item graphics
+> Shuriken=Trap: Inferno Orb {Feather}
+
+If you want your trap item to look like a specific item, you may declare it surrounded by {}. In this example, the fake Sacred Orb from Inferno Cavern is placed at the location of the Shuriken and given the appearance of the Feather. When touched, it will turn into bats.
+
+The behavior of trap item chests is a bit different when trap items are placed in this manner. The exploding chest remains the same and will simply explode when the chest is opened, but the other three trap items, rather than immediately spawning bats when opened, will spawn a fake item when opened which turns into bats when touched.
+
 ### Setting Interactions
-This feature does not yet handle setting interactions. If you place the Holy Grail somewhere and then try to generate a seed that uses the setting to receive it at the start of the game, the seed will not work as intended.
+Many invalid combinations of item placements and user settings will trigger an error message, but the randomizer will not catch everything for you. If you attempt to create a custom seed and it takes an unusually long time to resolve, there may be a problem with your placement logic.

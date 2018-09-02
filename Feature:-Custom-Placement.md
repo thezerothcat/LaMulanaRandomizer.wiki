@@ -34,6 +34,8 @@ The randomizer should provide an error message if you use an invalid item or loc
 
 will ensure that the Sacred Orb normally found in Gate of Guidance is treated as a removed item.
 
+Removed items cannot be given by NPCs or torude.exe scans, so if you declare an item removed, make sure to place it in a chest, as a floating item, or in a shop. If you prefer not to keep track of that, feel free to let the randomizer decide on the location for you.
+
 ### Cursing chests
 > Curse Coin: Guidance (Trap)
 

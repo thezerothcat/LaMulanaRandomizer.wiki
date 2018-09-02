@@ -27,7 +27,22 @@ Keep in mind that Pistol Ammo is specified in clips, not bullets.
 The randomizer should provide an error message if you use an invalid item or location name. The names used by the randomizer can be found in the following files:
 * https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/src/main/resources/lmr/randomizer/all/all_items.txt
 * https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/src/main/resources/lmr/randomizer/all/coin_chests.txt
+
+Trap items are not listed in a file, but there are only 4 of them:
+* Trap: Graveyard
+* Trap: Inferno Orb
+* Trap: Twin Ankh
+* Trap: Exploding
+
+Items appearing in a shop cannot be used as a location; instead, you should use the shop inventory name for items appearing in this file:
 * https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/src/main/resources/lmr/randomizer/all/shop_items.txt
+
+Shop names can be found here:
+* https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/src/main/resources/lmr/randomizer/all/all_shops.txt
+
+The shop names are, unfortunately, not very friendly; the shops in Temple of the Sun are particularly ambiguous. Shop 8 is the one tied to the Aim and Shoot puzzle, Shop 9 is the one at the bottom of the area which has no requirements for access, and Shop 10 is the one which requires the Death Seal.
+
+A future update may eventually provide an alternate naming scheme for shops, but at this time, using the existing names is the only option.
 
 ### Removing Items
 > !Sacred Orb (Gate of Guidance)

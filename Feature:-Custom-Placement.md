@@ -67,3 +67,6 @@ The behavior of trap item chests is a bit different when trap items are placed i
 
 ### Setting Interactions
 Many invalid combinations of item placements and user settings will trigger an error message, but the randomizer will not catch everything for you. If you attempt to create a custom seed and it takes an unusually long time to resolve, there may be a problem with your placement logic.
+
+### Custom Requirements
+If the randomizer's logic is too strict for your liking, you can add your own logic by creating a file called custom-placement.txt in the folder where you run the randomizer jar. The file format matches that of other requirements files. Existing logic will not be replaced, but you could provide alternate logic, such as glitches not recognized by the randomizer, or override a more generous requirement, such as allowing a boss to be fought with fewer Sacred Orbs.

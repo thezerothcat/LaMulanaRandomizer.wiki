@@ -1,7 +1,7 @@
 Things you should know about the randomizer.
 
 ### Backup doors
-A door has been added to allow access to the old Spring in the Sky shop after transforming it. Another door has been added to the bottom of Endless Corridor to allow access to the original Shrine of the Mother after defeating all 8 guardians (still requires doing the puzzle to enter the Shrine).
+A door has been added to allow access to the old Spring in the Sky shop after transforming it. Additional doors have been added at the entrances to Shrine of the Mother in Endless Corridor and Chamber of Extinction, allowing access to the original Shrine of the Mother after defeating all 8 guardians (still requires doing the puzzle to enter the Shrine).
 
 ### Activating mudmen
 You can use the Cog of the Soul in front of the tablet in Gate of Illusion at any time, but you'll still need to solve the fairy's puzzles to unlock the chest.

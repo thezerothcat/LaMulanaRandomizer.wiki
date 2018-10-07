@@ -1,1 +1,1 @@
-![Starting with Flare Gun and no main weapon](/images/subweaponstart.png)
+[[/images/subweaponstart.png|Starting with Flare Gun and no main weapon]]

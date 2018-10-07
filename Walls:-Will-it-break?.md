@@ -1,23 +1,23 @@
 Some things can only be broken with specific weapons. Here are some of the more unusual ones. If it's not on this list, it probably requires Bombs or can be broken by any weapon that can hit it.
 
 ### Temple of Moonlight: coin chest wall
-[[/images/Icon_shuriken.png|Shuriken]][[/images/Icon_rollingshuriken.png|Rolling Shuriken]][[/images/Icon_bomb.png|Bomb]][[/images/Icon_chakram.png|Chakram]][[/images/Icon_caltrops.png|Caltrops]][[/images/Icon_pistol.png|Pistol]]
+[[/images/shuriken.png|Shuriken]][[/images/rollingshuriken.png|Rolling Shuriken]][[/images/bomb.png|Bomb]][[/images/chakram.png|Chakram]][[/images/caltrops.png|Caltrops]][[/images/pistol.png|Pistol]]
 Breakable by any subweapon that can hit from the right (no Earth Spear, no Flare Gun).
 
 ### Temple of Moonlight: face in Moon-Gazing Pit
-[[/images/Icon_shuriken.png|Shuriken]] [[/images/Icon_rollingshuriken.png|Rolling Shuriken]] [[/images/Icon_bomb.png|Bomb]] [[/images/Icon_chakram.png|Chakram]] [[/images/Icon_caltrops.png|Caltrops]] [[/images/Icon_pistol.png|Pistol]]
+[[/images/shuriken.png|Shuriken]][[/images/rollingshuriken.png|Rolling Shuriken]][[/images/bomb.png|Bomb]][[/images/chakram.png|Chakram]][[/images/caltrops.png|Caltrops]][[/images/pistol.png|Pistol]]
 You can break the upper face using any subweapon, although there's no way to hit it with Earth Spears. The hitbox is around the lower part of the face, so if you have trouble, you're probably aiming too high. You may also need to be a small distance away from the face, especially if using Rolling Shurikens.
 
 ### Graveyard of the Giants: Silver Shield floor
-[[/images/Icon_knife.png|Knife]] [[/images/Icon_axe.png|Axe]] [[/images/Icon_katana.png|Katana]]
+[[/images/knife.png|Knife]][[/images/axe.png|Axe]][[/images/katana.png|Katana]]
 This one requires a main weapon that can hit floors below you, so you'll need Knife, Axe, or Katana.
 
 ### Gate of Illusion: Fairy Clothes room floor
-[[/images/Icon_knife.png|Knife]] [[/images/Icon_axe.png|Axe]] [[/images/Icon_katana.png|Katana]]
+[[/images/knife.png|Knife]][[/images/axe.png|Axe]][[/images/katana.png|Katana]]
 This one requires a main weapon that can hit floors below you, so you'll need Knife, Axe, or Katana.
 
 ### Gate of Illusion: Fairy Clothes coin chest wall
-[[/images/Icon_katana.png|Katana]]
+[[/images/katana.png|Katana]]
 Katana only.
 
 ### Shrine of the Mother: bounce.exe chest

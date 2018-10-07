@@ -44,6 +44,15 @@ The shop names are, unfortunately, not very friendly; the shops in Temple of the
 
 A future update may eventually provide an alternate naming scheme for shops, but at this time, using the existing names is the only option.
 
+### Determining Starting Items
+> Weapon: Axe
+
+This determines which starting weapon will be used for the seed. Subweapons can be used if enabled, and Chain Whip and Flail Whip are also valid options, even though you can't get them randomly.
+
+> Start: move.exe
+
+This gives the declared item immediately at the start of the game, as if you'd selected "Given at start" for the item on the "Things to randomize" tab. Any item is valid here, even if it doesn't appear on the randomizer normally.
+
 ### Removing Items
 > !Sacred Orb (Gate of Guidance)
 
@@ -65,8 +74,27 @@ If you want your trap item to look like a specific item, you may declare it surr
 
 The behavior of trap item chests is a bit different when trap items are placed in this manner. The exploding chest remains the same and will simply explode when the chest is opened, but the other three trap items, rather than immediately spawning bats when opened, will spawn a fake item when opened which turns into bats when touched.
 
+### Special instructions
+> Alternate Mother Ankh
+
+This introduces an extra Ankh Jewel into the shuffle (shops will have one more item than usual). Mother's ankh will be changed to require an Ankh Jewel instead of the usual empowered Key Sword.
+
+> Skip Mantras
+
+This automatically recites mantras for you, so your Key Sword is powered up as soon as you receive it.
+
+> Fill Vessel Yellow
+
+With this included, you will receive the yellow Medicine of the Mind in place of the Vessel. You can do the same with Green or Red medicine (which forces talking to Fobos in Dimensional Corridor to reset).
+
 ### Setting Interactions
 Many invalid combinations of item placements and user settings will trigger an error message, but the randomizer will not catch everything for you. If you attempt to create a custom seed and it takes an unusually long time to resolve, there may be a problem with your placement logic.
 
 ### Custom Requirements
 If the randomizer's logic is too strict for your liking, you can add your own logic by creating a file called custom-reqs.txt in the folder where you run the randomizer jar. The file format matches that of other requirements files. Existing logic will not be replaced, but you could provide alternate logic, such as glitches not recognized by the randomizer, or override a more generous requirement, such as allowing a boss to be fought with fewer Sacred Orbs.
+
+If the randomizer's logic is not strict _enough_ for your liking, you can add your own logic to custom-reqs.txt and additionally include a line in custom-placement.txt to remove the randomizer's provide logic.
+
+> Remove Logic: Event: Tiamat Defeated
+
+The above would remove all logic for defeating Tiamat, allowing you to provide your own. Note that if you do this but do not provide any alternative logic of your own, the randomizer will be unable to determine a valid seed.

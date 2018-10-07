@@ -1,1 +1,1 @@
-[[/images/subweaponstart.png|Starting with Flare Gun and no main weapon]]
+[[/images/subweaponstart.png|Starting with Flare Gun and no main weapon]][[/images/noquickswap.png|Main weapon quickswap should not be used]]

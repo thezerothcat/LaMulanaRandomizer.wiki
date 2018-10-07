@@ -1,2 +1,1 @@
-[/images/subweapon-start.png](Starting with Flare Gun and no main weapon)
-TBA
+[[/images/subweaponstart.png|Starting with Flare Gun and no main weapon]]

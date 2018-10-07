@@ -1,6 +1,6 @@
 [[/images/subweaponstart.png|Starting with Flare Gun and no main weapon]][[/images/noquickswap.png|Main weapon quickswap should not be used]]
 
-With this feature, you can start the game with only a subweapon. Using the main weapon quickswap buttons can crash the game, so you may want to rebind them until you get a main weapon.
+With this feature, you can start the game with only a subweapon. Using the main weapon quickswap buttons will crash the game, so you may want to rebind them until you get a main weapon.
 
 When starting with a subweapon, the ammo for that subweapon will cost nothing in shops, and a shop on the surface should sell the ammo you need.
 

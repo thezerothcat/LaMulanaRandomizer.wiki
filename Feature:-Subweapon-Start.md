@@ -8,3 +8,6 @@ It's recommended to start with the Holy Grail so you can return to the surface a
 
 ### Subweapon Only
 While not directly an option within the randomizer, you can use the [Custom Placement](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Feature:-Custom-Placement) feature to remove all main weapons from the game and set the Mother ankh to require Ankh Jewel instead of Key Sword. In this state, all subweapon ammo can be purchased for 0 instead of only the subweapon you started with. Some [walls have been adjusted](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Walls:-Will-it-break%3F) to allow the game to be completed without a main weapon.
+
+Those looking to try out subweapon-only can use this custom placements file for convenience:
+* [custom-placement.txt](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/files/custom-placement.txt)

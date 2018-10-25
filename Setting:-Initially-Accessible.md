@@ -57,7 +57,7 @@ There are 6 coin chests, 9 shops, 2 trap item locations, and 25 other item locat
 1. Map
 
 ### Temple of Moonlight
-Area cannot be accessed with Katana, Knife, or Key Sword. Caltrops and Flare Gun can open the warp, but Flare Gun alone can't access the items.
+Area cannot be accessed with Katana, Knife, or Key Sword. Caltrops and Flare Gun can open the warp, but Flare Gun alone can't access the items unless you can warp out.
 1. Grapple Claw
 2. Map
 

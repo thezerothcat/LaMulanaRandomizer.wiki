@@ -1,5 +1,7 @@
 Items with this setting will be placed in locations that don't require any items to access.
 
+This list was built assuming no randomized main weapon; starting weapons other than Whip may have limited access to some locations.
+
 There are 6 coin chests, 9 shops, 2 trap item locations, and 25 other item locations (chests, conversations, weapon cases, etc.) spread across Gate of Guidance, Mausoleum of the Giants, Temple of the Sun, Spring in the Sky, Inferno Cavern, Endless Corridor, Temple of Moonlight, and Twin Labyrinths.
 
 ## Initially accessible locations by area:
@@ -55,6 +57,7 @@ There are 6 coin chests, 9 shops, 2 trap item locations, and 25 other item locat
 1. Map
 
 ### Temple of Moonlight
+Area cannot be accessed with Katana, Knife, or Key Sword. Caltrops and Flare Gun can open the warp, but Flare Gun alone can't access the items.
 1. Grapple Claw
 2. Map
 

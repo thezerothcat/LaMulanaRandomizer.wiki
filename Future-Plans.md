@@ -4,9 +4,10 @@ Things that might happen someday, but probably not any time soon:
 * Configuration to restrict which random items can/can't be removed
 * Expansion of damage-boost settings/logic
 * More glitch options
-* Setting(s) to speed up playthroughs (no Xelpud revisit for Shrine pillar, maybe forcing coins/maps to the top of Gate of Time or giving Maternity Statue instead of Woman Statue)
+* Setting(s) to speed up playthroughs (maybe forcing coins/maps to the top of Gate of Time or giving Maternity Statue instead of Woman Statue)
 * Randomizing random NPC conversation doors with shops
 * Ability for coins to be placed where floating items are (spawning a chest instead)
+* Ability for removed items to be at NPC locations (causing the NPC to not give you anything)
 * Area (not screen) transition randomization
 
 Things that probably won't be added for a while, if ever:
@@ -20,4 +21,3 @@ Things that probably won't be added for a while, if ever:
 
 Some QoL improvements that should be made:
 * Extra bomb ammo available somewhere (maybe adding a pot on the Surface?)
-* Only having to visit Xelpud once for the Shrine pillar chest

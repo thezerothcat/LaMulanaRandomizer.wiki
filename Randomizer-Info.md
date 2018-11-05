@@ -24,6 +24,9 @@ It's possible to purchase actual subweapons from shops. They look the same as am
 ### Shrine of the Mother map
 The Shrine of the Mother map is the only map necessary to solve a puzzle in the randomizer. If you find this item in a shop, it will be called Shrine Map instead of just Map, and if you pick it up elsewhere, a shell horn sound will play (regardless of whether or not you've collected Shell Horn).
 
+### Proceed with caution
+The randomizer will not expect you to seek progress in a location you cannot escape from. Make sure not to overwrite your save in places like Tower of the Goddess (from Gate of Time), Chamber of Extinction (from Shrine of the Mother), upper Twin Labyrinths (without activating the elevator), or Tower of Ruin (after falling in from the upper sections) without making sure you have a way out.
+
 ### Err...not just once?
 If you fail the Chain Whip or Flail Whip puzzles, you should be granted another chance to solve them correctly if you leave the area and come back. The same applies for the passage between Temple of Moonlight and Twin Labyrinths.
 

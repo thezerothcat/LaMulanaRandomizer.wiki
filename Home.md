@@ -29,4 +29,4 @@ If you want to play the non-randomized game, there's a Restore button in the UI 
 ### Troubleshooting
 If you're having trouble running the randomizer:
 * Make sure you're on the correct java version.
-* Some people have reported that Windows 10 needs Java 8 to be on the same drive as the randomizer and the La-Mulana save file directory.
+* Some people have reported that Windows 10 needs Java 8 to be on the same drive as the randomizer and the La-Mulana game directory.

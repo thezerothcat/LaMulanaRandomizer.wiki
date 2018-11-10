@@ -27,3 +27,8 @@ There are a few configurations available in the UI. Once things are configured t
 Keep in mind that the randomizer may take some time to generate a seed (some settings may lead to faster/slower generation). You'll see it automatically update the seed number entry with a new number when it's finished.
 
 If you want to play the non-randomized game, there's a Restore button in the UI which should copy the backup files back into your La-Mulana directory.
+
+### Troubleshooting
+If you're having trouble running the randomizer:
+* Make sure you're on the correct java version.
+* Some people have reported that Windows 10 needs Java 8 to be on the same drive as the randomizer and the La-Mulana save file directory.

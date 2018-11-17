@@ -1,6 +1,6 @@
 # La-Mulana Randomizer
 
-Latest release: https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/1.43.1/randomizer-1.43.1.jar
+Latest release: https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/1.45.0/randomizer-1.45.0.jar
 
 Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
 
@@ -30,3 +30,4 @@ If you want to play the non-randomized game, there's a Restore button in the UI 
 If you're having trouble running the randomizer:
 * Make sure you're on the correct java version.
 * Some people have reported that Windows 10 needs Java 8 to be on the same drive as the randomizer and the La-Mulana game directory.
+* Some people have reported that RedHat and OpenJDK java don't work.

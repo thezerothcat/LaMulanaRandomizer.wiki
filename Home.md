@@ -31,3 +31,6 @@ If you're having trouble running the randomizer:
 * Make sure you're on the correct java version.
 * Some people have reported that Windows 10 needs Java 8 to be on the same drive as the randomizer and the La-Mulana game directory.
 * Some people have reported that RedHat and OpenJDK java don't work.
+
+### Development/Build Info
+The randomizer project can be built using maven ("clean package" will produce a jar containing all the needed dependencies).

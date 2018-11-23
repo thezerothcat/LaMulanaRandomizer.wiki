@@ -1,6 +1,7 @@
 # La-Mulana Randomizer
 
-Latest release: https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/1.45.0/randomizer-1.45.0.jar
+Latest release (Java 8, stable): https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/1.45.0/randomizer-1.45.0.jar
+Latest release (Java 11, beta): https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/2.0.0/randomizer-2.0.0.jar
 
 Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
 
@@ -12,7 +13,7 @@ It's strongly recommended to read the [Randomizer Info](https://github.com/theze
 If you think you're stuck/softlocked, please check the [Game Events FAQ](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Game-Events-FAQ) and/or [Unusual Interactions](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Unusual-Interactions) pages for some things you may not have considered.
 
 ### How to use:
-You will need Java 8 installed in order to run the randomizer jar.
+You will need Java 11 installed in order to run the randomizer jar.
 
 When using the UI jar for the first time, MAKE SURE you have clean, non-modified copies of script.rcd and script_code.dat in your La-Mulana directory! Failure to do so often results in unwinnable seeds.
 
@@ -29,8 +30,8 @@ If you want to play the non-randomized game, there's a Restore button in the UI 
 ### Troubleshooting
 If you're having trouble running the randomizer:
 * Make sure you're on the correct java version.
-* Some people have reported that Windows 10 needs Java 8 to be on the same drive as the randomizer and the La-Mulana game directory.
-* Some people have reported that RedHat and OpenJDK java don't work.
+* Some people have reported that Windows 10 needed Java 8 to be on the same drive as the randomizer and the La-Mulana game directory. It's not currently known whether the same will apply to Java 11.
+* Some people have reported that the RedHat and OpenJDK versions of Java 8 don't work with the randomizer.
 
 ### Development/Build Info
 The randomizer project can be built using maven ("clean package" will produce a jar containing all the needed dependencies).

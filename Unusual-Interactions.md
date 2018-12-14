@@ -26,3 +26,11 @@ You can kill the miniboss with many eyes using weapons that cause it to turn blu
 
 ### Aim and shoot
 This puzzle has several alternate solutions. Aside from the traditional Shuriken, you can use Flare Gun from below or roll a Bomb through the gap. You can even hit the pot with a Chakram using a properly timed double jump, but you won't be able to recover your Chakram.
+
+### Tower of the Goddess without Plane Model
+You may be expected to use Gate of Time to access Tower of the Goddess for the first time.
+
+If using randomized backside doors or transitions between areas, you may also be expected to enter Tower of the Goddess from the lower left entrance. In the base game, this causes the statue in question to disappear permanently, and this interaction has been preserved for the randomizer even if the door doesn't lead to Tower of Ruin.
+
+### Wraparound ladder in Gate of Illusion.
+In the room above the grail tablet in Gate of Illusion, there is a ladder that brings you back to Eden room of Gate of Illusion.

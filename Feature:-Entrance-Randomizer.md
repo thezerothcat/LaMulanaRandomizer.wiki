@@ -1,0 +1,11 @@
+### Randomize backside doors
+If this setting is enabled, backside doors that require the Bronze Mirror will be shuffled. Doors will be paired at random, and then each pair will be assigned a random boss. The boss number (1 through 7 corresponding to Amphisbaena, Sakit, Ellmac, Bahamut, Viy, Palenque, and Baphomet) will appear above the door once you have collected the Bronze Mirror.
+
+The non-boss-related doors leading into Gate of Time and out of Dimensional Corridor are currently not randomized.
+
+###Randomize transitions between areas
+If this setting is enabled, the directional doors/gates leading between different areas in the ruins will be randomized. Direction of transition will be preserved - no walking right into a door only to find yourself climbing up a ladder to your destination.
+
+Not all transitions are random yet. Some of them are nonrandom for logic-related reasons, others for technical complications.
+
+In general, one-way transitions, transitions in and out of Gate of Illusion, and transitions in and out of Shrine of the Mother are not random. Falling into pits (such as Ellmac's boss room, Viy's boss room, and the drain in Spring in the Sky leading to Temple of the Sun) is also not random, nor are Gate of Time or Burning Cavern (not to be confused with Inferno Cavern), or the door that opens based on defeating Skanda.

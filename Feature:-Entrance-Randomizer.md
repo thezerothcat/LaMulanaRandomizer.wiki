@@ -3,7 +3,7 @@ If this setting is enabled, backside doors that require the Bronze Mirror will b
 
 The non-boss-related doors leading into Gate of Time and out of Dimensional Corridor are currently not randomized.
 
-###Randomize transitions between areas
+### Randomize transitions between areas
 If this setting is enabled, the directional doors/gates leading between different areas in the ruins will be randomized. Direction of transition will be preserved - no walking right into a door only to find yourself climbing up a ladder to your destination.
 
 Not all transitions are random yet. Some of them are nonrandom for logic-related reasons, others for technical complications.

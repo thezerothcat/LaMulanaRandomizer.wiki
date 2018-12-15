@@ -34,3 +34,6 @@ If using randomized backside doors or transitions between areas, you may also be
 
 ### Wraparound ladder in Gate of Illusion.
 In the room above the grail tablet in Gate of Illusion, there is a ladder that brings you back to Eden room of Gate of Illusion.
+
+### Gate of Time in reverse
+If using randomized transitions between areas, it's possible to enter Chamber of Extinction via Gate of Time. The door back into Gate of Time is initially closed, but you can open it from the other side as usual.

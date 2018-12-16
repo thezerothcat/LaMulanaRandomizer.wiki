@@ -37,3 +37,6 @@ In the room above the grail tablet in Gate of Illusion, there is a ladder that b
 
 ### Gate of Time in reverse
 If using randomized transitions between areas, it's possible to enter Chamber of Extinction via Gate of Time. The door back into Gate of Time is initially closed, but you can open it from the other side as usual.
+
+### Lava transition
+With one-way transitions randomized, you may find yourself taking a ladder into the lake of lava at the bottom of Inferno Cavern. It's possible to swim out of the lava for access to Inferno Cavern with less than 64HP, but the randomizer won't expect it until you have 2 or more Sacred Orbs.

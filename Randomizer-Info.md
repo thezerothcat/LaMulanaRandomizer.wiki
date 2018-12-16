@@ -40,3 +40,6 @@ All mantra tablets can spawn as soon as you've spoken to Philosopher Giltoriyo o
 
 ### Recording shop inventory
 You can record the inventory of a shop using TextTrax, and the recorded text should match the randomized inventory.
+
+### Ice block puzzle in Graveyard of the Giants
+Rather than try to pick a preferred path or ensure that progress is available from neither or both solutions, the randomizer simply assumes that you'll hold off on choosing a puzzle solution until you have Feather and can access both the chest and the grail tablet path.

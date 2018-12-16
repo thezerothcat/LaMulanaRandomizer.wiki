@@ -3,6 +3,8 @@ If this setting is enabled, backside doors that require the Bronze Mirror will b
 
 The non-boss-related doors leading into Gate of Time and out of Dimensional Corridor are currently not randomized.
 
+There are some Bronze Mirror doors in the base game that are always open, but this has been changed for the randomizer so that all randomized backside doors require a boss and Bronze Mirror to open.
+
 ### Randomize transitions between areas
 Note: If using this setting without the ability to warp, you'll need to be extra cautious about saving in places you can't get out of.
 

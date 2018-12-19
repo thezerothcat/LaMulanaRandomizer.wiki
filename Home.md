@@ -6,6 +6,8 @@ Latest release (Java 11, beta): https://github.com/thezerothcat/LaMulanaRandomiz
 
 Older version (Java 8, stable): https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/1.45.0/randomizer-1.45.0.jar
 
+Release info: https://github.com/thezerothcat/LaMulanaRandomizer/releases
+
 Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
 
 Item tracker: https://github.com/thezerothcat/LMRItemTracker
@@ -16,7 +18,7 @@ It's strongly recommended to read the [Randomizer Info](https://github.com/theze
 If you think you're stuck/softlocked, please check the [Game Events FAQ](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Game-Events-FAQ) and/or [Unusual Interactions](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Unusual-Interactions) pages for some things you may not have considered.
 
 ### How to use:
-You will need Java 11 installed in order to run the randomizer jar. For those who have been using older versions of the randomizer with Java 8, it may be helpful to know that there is no distinction between JDK and JRE for Java 11 (only the JDK exists).
+You will need [Java 11](https://www.oracle.com/technetwork/java/javase/downloads/index.html) installed in order to run the randomizer jar. For those who have been using older versions of the randomizer with Java 8, it may be helpful to know that there is no distinction between JDK and JRE for Java 11 (only the JDK exists).
 
 When running the randomizer jar for the first time, MAKE SURE you have clean, non-modified copies of script.rcd and script_code.dat in your La-Mulana directory!
 

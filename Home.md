@@ -3,7 +3,7 @@
 * [Latest release (Java 11, beta)](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/2.3.2/randomizer-2.3.2.jar)
 * [Older version (Java 8, stable)](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/1.45.0/randomizer-1.45.0.jar)
 
-Release info: https://github.com/thezerothcat/LaMulanaRandomizer/releases
+Release details: https://github.com/thezerothcat/LaMulanaRandomizer/releases
 
 Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
 

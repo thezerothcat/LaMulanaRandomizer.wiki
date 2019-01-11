@@ -1,7 +1,5 @@
 [[/images/customplacement.png|Showing where you should put the custom-placement.txt file]]
 
-Note: This feature is still a work in progress!
-
 By creating a file called custom-placement.txt in the folder where you run the randomizer jar, you can specify some item placement details for the randomizer.
 
 ### Placing Items

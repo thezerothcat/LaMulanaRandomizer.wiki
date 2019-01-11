@@ -1,11 +1,12 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
 Things being worked on right now:
-* Entrance randomizer (area transitions) - currently with limitations
+* Entrance randomizer
 
-Planned followup for entrance rando:
-* Randomizing some of the transitions not part of the initial feature (Illusion, Shrine, one-way transitions)
+Near-term:
 * Plando updates for transitions (backside doors as well as other transitions)
+* Race-related updates, convenient seed-sharing 
+* Fools' Rando 2019
 
 Things that might happen someday, but probably not any time soon:
 * Configuration to restrict which random items can/can't be removed

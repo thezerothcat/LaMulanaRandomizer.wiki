@@ -12,9 +12,9 @@ If this setting is enabled, the directional doors/gates leading between differen
 
 Not all transitions are random yet. Some of them are nonrandom for logic-related reasons, others for technical complications.
 
-At this time, transitions in and out of Gate of Illusion and transitions in and out of Shrine of the Mother are not random. Falling into pits (such as Ellmac's boss room, Viy's boss room, and the drain in Spring in the Sky leading to Temple of the Sun) is also not random, nor are Burning Cavern (not to be confused with Inferno Cavern), the two doors between Temple of the Sun and Chamber of Extinction, or the doors in Chamber of Birth that open based on defeating Skanda.
+At this time, transitions that involve falling into pits (such as Ellmac's boss room, Viy's boss room, and the drain in Spring in the Sky leading to Temple of the Sun) are not random, nor are the warp to Temple of Moonlight, Burning Cavern (not to be confused with Inferno Cavern), or the two doors between Temple of the Sun and Chamber of Extinction.
 
 ### Randomize one-way transitions
-This includes some one-way transitions in the shuffle. Currently the only ones included are the ladder into Dimensional Corridor, the ladder into the lava pit in Inferno Cavern, and the ladder to Tower of the Goddess via Gate of Time.
+This includes some one-way transitions in the shuffle. Currently the transitions that qualify as one-way are the ladder into Dimensional Corridor, the ladder into the lava pit in Inferno Cavern, the ladder to Tower of the Goddess via Gate of Time, both of the ladders between Shrine of the Mother and Endless Corridor, and the ladder between Shrine of the Mother and Twin Labyrinths.
 
 If using this option, keep in mind that up and down ladder transitions are a risk. You could find yourself softlocked in Dimensional Corridor without Feather, even if you have the Holy Grail.

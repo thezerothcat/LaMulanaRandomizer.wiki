@@ -18,12 +18,12 @@ If enabled, the randomizer may expect you to use lamp glitch:
 
 ### Cat Pause
 
-If enabled, the randomizer may expect you to use lamp glitch:
+If enabled, the randomizer may expect you to use cat pause:
 * To access the Knife puzzle item and shop in Temple of the Sun
 * To access the Katana item without Twin Statue
 * To access the Earth Spear item without being able to reach the screen above and solve the puzzle normally
 * To access the Flail Whip item without being able to read (can be combined with Lamp Glitch if both are enabled)
-* To access the Angel Shield item without Dimensional Key chest without Origin Seal
+* To access the Angel Shield item without Dimensional Key
 * To access the shop in Temple of Moonlight without Bombs
 * To access the Chamber of Birth grail point by jumping through the trap door
 * To solve the puzzle to unlock the ladder in the lower part of Gate of Illusion without Anchor or damage boosting by jumping through the trap door
@@ -82,4 +82,9 @@ Requires: Hermes' Boots
 If enabled, the randomizer may expect you to use object zip:
 * To access the Chamber of Birth grail point using the pot left of the ladder
 
+### Screen Mash
+Requires: Hermes' Boots, Grapple Claw
 
+If enabled, the randomizer may expect you to use screen mash:
+* To access Shrine of the Mother from the lower entrance with the moving platform
+* To access the upper part of Tower of Ruin containing the coin chest from the grail tablet (by bringing a moving platform from Spring in the Sky)

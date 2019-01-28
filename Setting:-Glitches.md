@@ -59,6 +59,7 @@ If enabled, the randomizer may expect you to use raindrop:
 * To enter, warp between, and/or escape from the teleport area in Chamber of Extinction/Chamber of Birth
 * To bypass the skull wall blocking access to the Death Seal chest and translation tablet in the Shrine of the Mother room accessed from Endless Corridor (raindrop out, then stop jumping and hold right during the transition)
 * To enter Shrine of the Mother from Endless Corridor without reading the tablet and fighting the minibosses
+* To reach the screen containing the Katana weapon case from the room left of the Dimensional Corridor entrance
 * To escape to the Surface without the Holy Grail
 
 ### Ice Raindrop

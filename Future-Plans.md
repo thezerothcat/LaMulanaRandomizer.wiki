@@ -1,12 +1,12 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
 Things being worked on right now:
-* Entrance randomizer
+* Fools' Rando 2019
+* Boss-specific ankh jewels
 
 Near-term:
-* Plando updates for transitions (backside doors as well as other transitions)
 * Race-related updates, convenient seed-sharing 
-* Fools' Rando 2019
+* Entrance rando improvements (transition numbering updates, possibly shuffling additional backside doors)
 
 Things that might happen someday, but probably not any time soon:
 * Configuration to restrict which random items can/can't be removed
@@ -16,6 +16,7 @@ Things that might happen someday, but probably not any time soon:
 * Randomizing random NPC conversation doors with shops
 * Ability for coins to be placed where floating items are (spawning a chest instead)
 * Ability for removed items to be at NPC locations (causing the NPC to not give you anything)
+* Limited enemy randomization (subject to graphics limitations)
 
 Things that probably won't be added for a while, if ever:
 * Music randomization
@@ -28,3 +29,4 @@ Things that probably won't be added for a while, if ever:
 
 Some QoL improvements that should be made:
 * Extra bomb ammo available somewhere (maybe adding a pot on the Surface?)
+* Respawning money pot on the surface, as a failsafe if there's a seed that requires too much money

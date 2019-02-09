@@ -8,6 +8,8 @@ Known issues: https://github.com/thezerothcat/LaMulanaRandomizer/issues
 
 Item tracker: https://github.com/thezerothcat/LMRItemTracker
 
+Discord community: https://discord.gg/Jx7rfcK
+
 ### Please read:
 It's strongly recommended to read the [Randomizer Info](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Randomizer-Info) page before playing the randomizer.
 

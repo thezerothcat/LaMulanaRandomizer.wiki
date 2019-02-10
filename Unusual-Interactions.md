@@ -32,6 +32,9 @@ You may be expected to use Gate of Time to access Tower of the Goddess for the f
 
 If using randomized backside doors or transitions between areas, you may also be expected to enter Tower of the Goddess from the lower left entrance. In the base game, this causes the statue in question to disappear permanently, and this interaction has been preserved for the randomizer even if the door doesn't lead to Tower of Ruin.
 
+### Death Seal chest from True Shrine of the Mother
+After defeating all bosses to transform Shrine of the Mother, you can access the Death Seal chest, since the wall of skulls does not appear in the transformed version of Shrine of the Mother.
+
 ### Wraparound ladder in Gate of Illusion.
 In the room above the grail tablet in Gate of Illusion, there is a ladder that brings you back to Eden room of Gate of Illusion.
 

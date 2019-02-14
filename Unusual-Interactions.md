@@ -27,10 +27,13 @@ You can kill the miniboss with many eyes using weapons that cause it to turn blu
 ### Aim and shoot
 This puzzle has several alternate solutions. Aside from the traditional Shuriken, you can use Flare Gun from below or roll a Bomb through the gap. You can even hit the pot with a Chakram using a properly timed double jump, but you won't be able to recover your Chakram.
 
-### Tower of the Goddess without Plane Model
+### Tower of the Goddess without Bronze Mirror
 You may be expected to use Gate of Time to access Tower of the Goddess for the first time.
 
+### Tower of the Goddess without Plane Model
 If using randomized backside doors or transitions between areas, you may also be expected to enter Tower of the Goddess from the lower left entrance. In the base game, this causes the statue in question to disappear permanently, and this interaction has been preserved for the randomizer even if the door doesn't lead to Tower of Ruin.
+
+For the upper left entrance, you appear behind the statue but can jump out of it, leaving you trapped in Tower of the Goddess unless you have another way out. This can also provide access to Tower of the Goddess (if you aren't trapped there).
 
 ### Death Seal chest from True Shrine of the Mother
 After defeating all bosses to transform Shrine of the Mother, you can access the Death Seal chest, since the wall of skulls does not appear in the transformed version of Shrine of the Mother.

@@ -2,6 +2,7 @@ There are a lot of things I'd like to add to the randomizer. No guarantees as to
 
 Things being worked on right now:
 * Fools' Rando 2019
+* Shuffling the remaining non-boss "backside" doors
 * Boss-specific ankh jewels
 
 Near-term:

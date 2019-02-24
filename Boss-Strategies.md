@@ -1,3 +1,5 @@
+This is not a complete listing of strategies, but you may find some useful combat tips here.
+
 # Minibosses
 ## Twin Labyrinths
 ### Zu (No Lamp of Time)

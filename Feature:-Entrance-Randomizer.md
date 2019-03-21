@@ -10,7 +10,7 @@ If this setting is enabled, "backside doors" that do not require the Bronze Mirr
 
 This means that a random door may send you to Endless Corridor with no way back, and that you may be able to do at least some parts of Dimensional Corridor without Feather.
 
-Not all doors have requirements in this mode. The door out of Dimensional Corridor is always open, and the door in Gate of Time will have either no requirement or Key Fairy to open it.
+Not all doors have requirements in this mode. The door out of Dimensional Corridor is always open, and the door in Gate of Time will have either no requirement or Key Fairy to open it. Some other doors may also have no requirements, depending on the arrangement. If transitions are also randomized, it's possible to encounter a seed where you enter the ruins via a no-requirement door on the Surface instead of through the normal right transition.
 
 ### Randomize transitions between areas
 Note: If using this setting without the ability to warp, you'll need to be extra cautious about saving in places you can't get out of.

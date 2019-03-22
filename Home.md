@@ -1,6 +1,6 @@
 # La-Mulana Randomizer
 * [Latest release (Java 11, stable)](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/2.13.0/randomizer-2.13.0.jar)
-* [Latest release (Java 11, beta)](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/2.16.0/randomizer-2.16.0.jar)
+* [Latest release (Java 11, beta)](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/2.17.1/randomizer-2.17.1.jar)
 * [List of all releases, in case I forget to update the latest-version link](https://github.com/thezerothcat/LaMulanaRandomizer/releases)
 
 Release details: https://github.com/thezerothcat/LaMulanaRandomizer/releases

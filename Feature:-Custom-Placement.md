@@ -53,6 +53,12 @@ This determines which starting weapon will be used for the seed. Subweapons can 
 
 This gives the declared item immediately at the start of the game, as if you'd selected "Given at start" for the item on the "Things to randomize" tab. Any item is valid here, even if it doesn't appear on the randomizer normally.
 
+### Determining Starting Location
+
+> Location: Gate of Time (Surface)
+
+This determines the starting location for those using a random starting location. Not all locations are supported at this time. It's expected to use the name of the area (Inferno Cavern, Gate of Illusion, etc.) or in some cases a shortened form (such as Illusion).
+
 ### Removing Items
 > !Sacred Orb (Gate of Guidance)
 

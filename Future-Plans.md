@@ -1,15 +1,13 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
 Things being worked on right now:
-* Fools' Rando 2019
-* Shuffling the remaining non-boss "backside" doors
-* Boss-specific ankh jewels
-
-Near-term:
-* Race-related updates, convenient seed-sharing 
-* Entrance rando improvements (transition numbering updates, possibly shuffling additional backside doors)
+* Random starting location
 
 Things that might happen someday, but probably not any time soon:
+* Race-related updates, convenient seed-sharing 
+* Entrance rando improvements (transition numbering updates, possibly shuffling additional transitions)
+* Boss/enemy randomization
+* Boss-specific ankh jewels
 * Configuration to restrict which random items can/can't be removed
 * Expansion of damage-boost settings/logic
 * More glitch options

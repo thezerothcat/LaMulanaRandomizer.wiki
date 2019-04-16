@@ -7,7 +7,8 @@ The wall that separates the two sides of Graveyard of the Giants can be broken f
 You can knock over the pillar in Chamber of Birth with only Feather. It's based on how much time you spend near the top of the pillar, so you need to delay your second jump a bit.
 
 ### Pazuzu with Feather
-https://clips.twitch.tv/SpoopyTriangularCormorant4Head
+[Video link](https://clips.twitch.tv/SpoopyTriangularCormorant4Head)
+
 You can reach Pazuzu with Feather but no Grapple Claw if you time the cycles correctly.
 
 ### Axe with Feather

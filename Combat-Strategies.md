@@ -53,7 +53,7 @@ If you're good at timing or can afford taking a hit or two, it's probably faster
 
 (video to be added)
 
-### Ushum
+### Ushum (Caltrops)
 Requires: Caltrops
 
 Even if you don't get the one-cycle, you can do a lot of damage with very little risk to Lemeza this way.

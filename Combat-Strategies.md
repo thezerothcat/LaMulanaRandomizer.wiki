@@ -88,6 +88,7 @@ Requires: upward-hitting weapons (Whip/Axe preferred)
 There's a safe spot you can stand during all 3 phases which allows you to kill the enemies without taking any damage. Note that you need to move out of the way as the second wave spawns in order to avoid a hit.
 
 Safe spot (shown in phase 3): https://clips.twitch.tv/ModernLuckyRutabagaCurseLit
+
 Dodging phase 2 spawn: https://clips.twitch.tv/GentleAbrasiveHyenaSSSsss
 
 ### Mushnahhu (any%)

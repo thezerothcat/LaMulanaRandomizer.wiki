@@ -20,10 +20,15 @@ Pistol is the only subweapon capable of interrupting Zu, but if you time your hi
 https://www.twitch.tv/videos/310789514
 
 ## Dimensional Corridor
-### Kulullu (fast)
+### Kulullu (Main Weapon)
 Kulullu always starts the fight in the same place, and there's a safe spot you can stand to get in a lot of damage, or possibly one-cycle depending on your items.
 
 https://clips.twitch.tv/ImportantSpinelessSangKappa
+
+### Kulullu (Caltrops)
+If you can't do enough DPS for a one-cycle with your main weapon, you can spam Caltrops for the same effect.
+
+https://clips.twitch.tv/CleanFragileRedpandaPanicBasket
 
 ### Kulullu (No Helmet)
 Requires: any forward-hitting subweapon

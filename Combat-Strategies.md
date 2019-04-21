@@ -1,5 +1,12 @@
 This is not a complete listing of strategies, but you may find some useful combat tips here.
 
+# Regular Enemies
+## Chamber of Birth
+### Ninja (coin chest)
+Killing the ninja to reach the coin chest can be tricky. While better strats probably do exist, this will allow you to spawn the ninja quickly and reliably.
+
+https://clips.twitch.tv/VenomousPluckyCardLeeroyJenkins
+
 # Minibosses
 ## Twin Labyrinths
 ### Zu (No Lamp of Time)

@@ -25,6 +25,7 @@ https://clips.twitch.tv/FancyTrustworthyOrcaPrimeMe
 
 ### Lahamu (Chakram)
 Requires: Chakram
+
 A pretty safe way to fight Lahamu without taking damage, if you're willing to sacrifice a few Chakrams.
 
 Ring: https://clips.twitch.tv/CuteTentativeWitchOptimizePrime

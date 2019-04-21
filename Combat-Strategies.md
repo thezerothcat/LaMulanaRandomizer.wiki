@@ -23,6 +23,15 @@ Requires: any forward-hitting subweapon
 
 https://clips.twitch.tv/FancyTrustworthyOrcaPrimeMe
 
+### Ugallu
+Requires: Shield
+
+You can block Ugallu's dashing attack with the shield. If you do, Ugallu will continue to fly offscreen, and is guaranteed to land when flying back onto the screen.
+
+It's also helpful to know that Ugallu can only jump onto platforms or the center part of the floor, so the floor underneath the left/right platform is safe except when Ugallu swoops in for a landing from the left/right side.
+
+https://clips.twitch.tv/CaringRelatedPheasantSpicyBoy
+
 ### Lahamu (Chakram)
 Requires: Chakram
 
@@ -32,6 +41,18 @@ Ring: https://clips.twitch.tv/CuteTentativeWitchOptimizePrime
 
 No Ring: https://clips.twitch.tv/AggressiveBovineYamPlanking
 
+### Lahamu (Fish Form)
+Requires: Rolling Shuriken, Earth Spear, Caltrops, or Bomb
+
+Jump into the water, wait for Lahamu to follow you in, then jump up and land on the platform with the ladder. Instead of climbing the ladder, stand on the platform and rain subweapons down onto Lahamu as he swims back and forth.
+
+(video to be added)
+
+### Lahamu (Main Weapon)
+If you're good at timing or can afford taking a hit or two, it's probably faster to just melee him like the speedrun does.
+
+(video to be added)
+
 ### Ushum
 Requires: Caltrops
 
@@ -39,11 +60,21 @@ Even if you don't get the one-cycle, you can do a lot of damage with very little
 
 https://clips.twitch.tv/CleverResilientBeePraiseIt
 
+### Ushum
+If you don't have a good weapon for Ushum, you can generally get him to go in circles after a few passes, if you position correctly.
+
+(video to be added)
+
 ### Mushnahhu (safe)
-(To be added - there's a spot right next to the sphere in the middle where you can safely stand to avoid taking damage)
+Requires: upward-hitting weapons (Whip/Axe preferred)
+
+There's a safe spot you can stand during all 3 phases which allows you to kill the enemies without taking any damage. Note that you need to move out of the way as the second wave spawns in order to avoid a hit.
+
+Safe spot (shown in phase 3): https://clips.twitch.tv/ModernLuckyRutabagaCurseLit
+Dodging phase 2 spawn: https://clips.twitch.tv/GentleAbrasiveHyenaSSSsss
 
 ### Mushnahhu (any%)
-There's a faster quick kill, but this is the one used by the speedrun.
+There's a faster quick kill than this, but this is the one used by the speedrun right now.
 
 https://www.youtube.com/watch?v=THmYHNEDhTM
 

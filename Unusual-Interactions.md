@@ -20,10 +20,10 @@ You can reach the boulder in the Axe room with Feather but no Hermes' Boots. Jum
 With Grapple Claw but no Hermes' Boots, you can get far enough up in the Axe room to throw Shurikens at the boulder.
 
 ### Spring in the Sky without Scalesphere
-Everything in the area can be done on 32hp, although you may need an hp refill to take on the fish.
+Since the non-randomized game places Scalesphere inside Spring in the Sky, the randomizer does not consider it to be required for swimming through water if you have enough HP to do so without.
 
 ### Tiamat's children without Helmet
-One of the minibosses in Dimensional Corridor is in a room with waterfalls. If you enter the room via the ladder on the right, you can spawn the miniboss, finish the fight with projectiles, and climb back up the ladder to leave.
+One of the minibosses in Dimensional Corridor is in a room with waterfalls. If you enter the room via the ladder on the right, you can spawn the miniboss, finish the fight with projectiles, and climb back up the ladder to leave. See the [Combat Strategies](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Combat-Strategies#kulullu-no-helmet) page for more details.
 
 ### Endless Corridor without alternate weapons
 You can kill the miniboss with many eyes using weapons that cause it to turn blue. Damage for those weapons is reduced, but the miniboss will eventually die.

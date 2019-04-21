@@ -4,6 +4,8 @@ This page is for lesser-known things the randomizer might expect you to do.
 The wall that separates the two sides of Graveyard of the Giants can be broken from the left side if you have Bombs as well as the Ring.
 
 ### Woman Statue chest with Feather
+[Video link](https://clips.twitch.tv/CoweringPluckyPrariedogPeoplesChamp)
+
 You can knock over the pillar in Chamber of Birth with only Feather. It's based on how much time you spend near the top of the pillar, so you need to delay your second jump a bit.
 
 ### Pazuzu with Feather

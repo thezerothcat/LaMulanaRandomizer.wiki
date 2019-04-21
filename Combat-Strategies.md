@@ -65,6 +65,11 @@ If you don't have a good weapon for Ushum, you can generally get him to go in ci
 
 (video to be added)
 
+### Urmahlullu
+The middle stream of bubbles will be aimed at your current position when Urmahlullu's eyes glow. You can use this knowledge to find a safe place during attacks.
+
+https://clips.twitch.tv/FragilePeacefulHamsterDBstyle
+
 ### Mushnahhu (safe)
 Requires: upward-hitting weapons (Whip/Axe preferred)
 

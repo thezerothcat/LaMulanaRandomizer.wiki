@@ -25,3 +25,6 @@ A list of which seals are used where.
 * Discount shop in Temple of the Sun
 * Sacred Orb chest at the top of Dimensional Corridor
 * Nuwa
+
+### All Seals
+* Sacred Orb chest in Shrine of the Mother

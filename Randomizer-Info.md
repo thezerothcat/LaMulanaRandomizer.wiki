@@ -35,6 +35,9 @@ The ability to buy the Angel Shield from the shop in Graveyard of the Giants has
 ### Whip/Shield upgrades
 The best whip and shield are always the ones you keep. You won't lose your Flail Whip by picking up Chain Whip, and the fake Silver Shield can't replace your real one.
 
+### Ammo logic
+If you can't reach a shop to purchase ammo for your subweapon, the randomizer will not expect you to be able to use that subweapon. The exception to this is if you can bring an attack fairy and have it use a subweapon for you, but this is not a common requirement.
+
 ### Reciting mantras
 All mantra tablets can spawn as soon as you've spoken to Philosopher Giltoriyo of Spring in the Sky. For VIY, the snake statue becomes breakable, and placing a weight on the pedestal behind it will unlock the mantra tablet as usual. You'll still need to learn La-Mulanese before you can read the tablets. Mantras can be recited in any order, so you can get an early start on mantras if you find the necessary items.
 

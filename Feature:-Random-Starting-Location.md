@@ -1,4 +1,4 @@
-The randomizer allows you to start in locations that are not the Surface. Currently supported starting locations include Inferno Cavern, Gate of Illusion, and if transitions are randomized, the Gate of Time Surface.
+The randomizer allows you to start in locations that are not the Surface. Currently supported starting locations include Gate of Guidance, Mausoleum of the Giants, Inferno Cavern, front or back Twin Labyrinths, Endless Corridor, and Gate of Illusion, and if transitions are randomized, Graveyard of the Giants, Tower of the Goddess, Chamber of Birth, and the Gate of Time Surface.
 
 When you load the provided save file, you will find yourself at the grail tablet for your starting location. You will be able to use the Holy Grail to warp to this location, but all other warps, including the Surface, will have to be acquired in the usual manner.
 

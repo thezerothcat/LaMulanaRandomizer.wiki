@@ -10,7 +10,7 @@ Item tracker: https://github.com/thezerothcat/LMRItemTracker
 La-Mulana Discord community: https://discord.gg/Jx7rfcK
 
 ### Please read:
-It's strongly recommended to read the [Randomizer Info](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Randomizer-Info) page before playing the randomizer.
+It's strongly recommended to read the [Randomizer Info](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Randomizer-Info) page before playing the randomizer. There's also a page for [Recommended Settings](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Recommended-Settings).
 
 If you think you're stuck/softlocked, please check the [Game Events FAQ](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Game-Events-FAQ) and/or [Unusual Interactions](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Unusual-Interactions) pages for some things you may not have considered.
 

@@ -34,6 +34,8 @@ This puzzle has several alternate solutions. Aside from the traditional Shuriken
 ### Tower of the Goddess without Bronze Mirror
 You may be expected to use Gate of Time to access Tower of the Goddess for the first time.
 
+If you don't have Feather yet, there's a breakable wall above the pipes on the right-hand side that allows access to the remainder of the tower.
+
 ### Tower of the Goddess without Plane Model
 If using randomized backside doors or transitions between areas, you may also be expected to enter Tower of the Goddess from the lower left entrance. In the base game, this causes the statue in question to disappear permanently, and this interaction has been preserved for the randomizer even if the door doesn't lead to Tower of Ruin.
 

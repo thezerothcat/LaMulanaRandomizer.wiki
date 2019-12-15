@@ -57,6 +57,8 @@ Only enable this if you're prepared to check the Hell Temple shop for required i
 * Random starting location is still fairly limited, with more locations to be added in a future release. Some starting locations may only be available with random transitions, due to limitations with the original layout.
 
 # Randomization logic tab
+Probably one of the most important tabs to look at. Preferred logic tends to vary quite a bit.
+
 ## Damage-boost logic
 Turn them on if you don't mind this sort of thing. There's a page with [more detailed information about damage-boost logic](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Setting:-Damage-boosting).
 ## Glitch logic
@@ -91,3 +93,12 @@ This generally tries to keep combat logic reasonable, based on requests/suggesti
 
 ## Require all items to be accessible
 This setting is not recommended. It makes seed generation significantly slower, and there are other settings to ensure you won't be under-equipped.
+
+# Appearance tab
+This is all personal preference.
+## All chests use coin chest graphics
+* Turn it on if you don't want to know whether you'll get coins or items before opening a chest.
+* Graphics mods can be used if you don't like the basic coin chest appearance.
+## Random item and chest graphics
+* Chest graphics are randomized instead of based on their contents.
+* Some items may have a different appearance until you collect them.

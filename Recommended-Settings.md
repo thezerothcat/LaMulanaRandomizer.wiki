@@ -103,3 +103,13 @@ This is all personal preference.
 ## Random item and chest graphics
 * Chest graphics are randomized instead of based on their contents.
 * Some items may have a different appearance until you collect them.
+# Gameplay changes tab
+Changes to how the game works.
+## Convenience changes
+All of these are generally recommended.
+## Alternate Mother Ankh
+Turn this on if you'd rather find a 9th Ankh Jewel than recite the 8 mantras required to empower your Key Sword.
+## Hard Mode activates automatically at the start
+* Turn this on if you want to play on hardmode.
+* The randomizer will consider hardmode requirements for combat logic with this enabled.
+* This skips the requirement of finding Mausoleum of the Giants and reading the tablet to turn on hardmode.

@@ -113,3 +113,14 @@ Turn this on if you'd rather find a 9th Ankh Jewel than recite the 8 mantras req
 * Turn this on if you want to play on hardmode.
 * The randomizer will consider hardmode requirements for combat logic with this enabled.
 * This skips the requirement of finding Mausoleum of the Giants and reading the tablet to turn on hardmode.
+# Removed items tab
+Remove specific or random items.
+## Map
+Replaces maps in chests with 10 coins or a weight.
+## Main Weapons
+Forces a subweapon-only playthrough. All subweapons cost 0g to refill ammo, and specific ones may be required for some bosses.
+## Spaulder
+Replaces Spaulder, for those who dislike its effects.
+
+## Number of random items to remove
+This is for removing random items. It won't remove anything that's required, but those requirements may vary depending on your other settings.

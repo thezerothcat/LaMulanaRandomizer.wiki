@@ -50,3 +50,44 @@ This just shuffles the 4 cursed chests so they can be on any chest in the game.
 
 ## Randomize Dracuet's shop
 Only enable this if you're prepared to check the Hell Temple shop for required items.
+
+# Locations tab
+* These settings change the way different parts of the ruins connect to each other.
+* Randomize non-boss doors and Randomize one-way transitions allows a lot more variety. The option to leave them disabled may eventually be removed.
+* Random starting location is still fairly limited, with more locations to be added in a future release. Some starting locations may only be available with random transitions, due to limitations with the original layout.
+
+# Randomization logic tab
+## Damage-boost logic
+Turn them on if you don't mind this sort of thing. There's a page with [more detailed information about damage-boost logic](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Setting:-Damage-boosting).
+## Glitch logic
+Turn them on if you don't mind this sort of thing. There's a page with [more detailed information about glitch logic](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Setting:-Glitches).
+
+## Require Ice Cape for swimming through lava
+* This one's really up to personal preference. Both options are well supported.
+* Turning it on can slow generation a bit since it forces Ice Cape before Viy.
+
+## Require Flare Gun for Chamber of Extinction
+* This one's really up to personal preference. Both options are well supported.
+* Turning it on can slow generation a bit since it forces Flare Gun before doing anything in Chamber of Extinction except for unlocking the Bronze Mirror block.
+* Leaving it off can make things challenging if any sort of enemy randomization is in effect.
+
+## Key Fairy chests/doors expect miracle + mekuri
+* Turn this on unless you want the randomizer to expect you to reroll for a 5% key fairy as part of logic.
+* The setting doesn't prevent you from trying your luck with the fairies; only the seed generation logic is affected.
+
+## Include subweapon-only boss logic
+Turn it on if you're prepared to fight bosses using only subweapons.
+
+## Boss Logic
+Recommendation: Easier, unless you're looking for a challenge or want to speed up generation.
+
+### Easier
+This generally tries to keep combat logic reasonable, based on requests/suggestions from the La-Mulana community.
+
+### Harder
+* Combat logic has only the bare minimum requirements.
+* Unless you also play with random removed items, you're likely to wind up with more than minimal equipment most of the time, even with this enabled.
+* Faster seed generation than Easier logic.
+
+## Require all items to be accessible
+This setting is not recommended. It makes seed generation significantly slower, and there are other settings to ensure you won't be under-equipped.

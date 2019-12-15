@@ -1,7 +1,12 @@
-# Items/Shops
+# Commonly-used settings strings
+## Fast seeds, beginner-friendly logic
+2.22.0-3f45fa7f-a2a766-0-0-0-301-1-0-0-0
+* If you want random weapons, turn that on under Items/Shops
+* If you don't want to recite mantras, check Gameplay changes to turn on Alternate Mother Ankh
 
+***
+# Items/Shops tab
 ## Specific Items
-
 ### Fast Seeds/beginner-friendly
 * Starting with Holy Grail allows warping, and mirai.exe enables warping to backsides. This can save a lot of walking time.
 * Starting with TextTrax is helpful for recording shop contents and prices.

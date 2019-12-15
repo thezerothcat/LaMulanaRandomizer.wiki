@@ -22,12 +22,11 @@ This option tends to slow down seed generation and is typically not recommended.
 * If you're looking to play subweapon-only, you'll want to remove Main Weapons in the Removed items tab.
 
 ## Shop Randomization
-* All items is the recommended setting here.
-* Unique items only is rarely used, and probably not as thoroughly tested. It may eventually be removed.
+_All items_ is the recommended setting here. Unique items only is rarely used, and probably not as thoroughly tested. It may eventually be removed.
 
 ## Provocative Bathing Suit randomization
 * Stick with Not randomized if you don't want to see Lemeza in a swimsuit.
-* If you select Random, Hell Temple may contain a non-map item.
+* Don't select Random unless you're prepared to do Hell Temple for a potentially required item.
 
 ## Randomize coin chests
 Most people turn this on. Check out the [La-Mulana remake wiki](https://lamulana-remake.fandom.com/wiki/Coin_Chest_Locations) for a list of coin chest locations if you need them.
@@ -45,4 +44,4 @@ Most people turn this on. Check out the [La-Mulana remake wiki](https://lamulana
 This just shuffles the 4 cursed chests so they can be on any chest in the game.
 
 ## Randomize Dracuet's shop
-This is the shop directly below the starting screen in Hell Temple, about halfway into the area. Only enable this if you're prepared to look there for required items.
+Only enable this if you're prepared to check the Hell Temple shop for required items.

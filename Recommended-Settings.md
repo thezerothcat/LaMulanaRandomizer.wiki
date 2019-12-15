@@ -6,6 +6,7 @@
 
 ***
 # Items/Shops tab
+Settings for starting items, and whether or not to shuffle some specific types of items.
 ## Specific Items
 ### Fast Seeds/beginner-friendly
 * Starting with Holy Grail allows warping, and mirai.exe enables warping to backsides. This can save a lot of walking time.
@@ -52,7 +53,7 @@ This just shuffles the 4 cursed chests so they can be on any chest in the game.
 Only enable this if you're prepared to check the Hell Temple shop for required items.
 
 # Locations tab
-* These settings change the way different parts of the ruins connect to each other.
+Settings to change the way you navigate through the ruins.
 * Randomize non-boss doors and Randomize one-way transitions allows a lot more variety. The option to leave them disabled may eventually be removed.
 * Random starting location is still fairly limited, with more locations to be added in a future release. Some starting locations may only be available with random transitions, due to limitations with the original layout.
 

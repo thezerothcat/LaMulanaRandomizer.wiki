@@ -53,8 +53,11 @@ In the room above the grail tablet in Gate of Illusion, there is a ladder that b
 ### Gate of Time in reverse
 If using randomized transitions between areas, it's possible to enter Chamber of Extinction via Gate of Time. The door back into Gate of Time is initially closed, but you can open it from the other side as usual.
 
-### Tower of the Goddess from behind a statue
-With backside doors or one-way transitions randomized, it's possible to enter Tower of the Goddess from behind one of the goddess statues. The one with the shield doesn't move unless you enter from the Tower of the Goddess side, but the one blocking the up-ladder will disappear if you have the Plane Model. The one on the left, however, will disappear permanently if you enter from that side, with or without Plane Model, as it does in the base game.
+### Twin Labyrinths poison clear without Twin Statue
+If using randomized transitions between areas, you may wind up in the room where you place the first of two weights in order to clear the poison in Twin Labyrinths. The timer will not start, but you can still place the weight, and if you leave the room and then enter from Ellmac's room normally, you'll be able to place the second weight and clear the poison.
 
-### Lava transition
-With one-way transitions randomized, you may find yourself taking a ladder into the lake of lava at the bottom of Inferno Cavern. It's possible to swim out of the lava for access to Inferno Cavern with less than 64HP, but the randomizer won't expect it until you have 2 or more Sacred Orbs.
+### Tower of the Goddess from behind a statue
+With backside doors or one-way transitions randomized, it's possible to enter Tower of the Goddess from behind one of the goddess statues. The one with the shield doesn't move unless you enter from the Tower of the Goddess side, but the one blocking the up-ladder will disappear if you have the Plane Model. The one on the left which normally leads to Tower of Ruin, however, will disappear permanently if you enter from that side, with or without Plane Model, as it does in the base game.
+
+### Inferno Cavern through lava transition
+With one-way transitions randomized, you may find yourself taking a ladder into the lake of lava at the bottom of Inferno Cavern. It's possible to swim out of the lava for access to Inferno Cavern with less than 64HP, but the randomizer won't expect it until you have 2 or more Sacred Orbs (or Ice Cape, if your settings require it).

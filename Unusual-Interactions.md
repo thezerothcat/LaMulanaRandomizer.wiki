@@ -54,7 +54,17 @@ You can reach the boulder in the Axe room with Feather but no Hermes' Boots. Jum
 ### Axe with Grapple Claw and Shuriken
 With Grapple Claw but no Hermes' Boots, you can get far enough up in the Axe room to throw Shurikens at the boulder.
 
-## Tower of the Goddess
+## Chamber of Birth
+### Woman Statue chest with Feather
+[Video link](https://clips.twitch.tv/CoweringPluckyPrariedogPeoplesChamp)
+
+You can knock over the pillar in Chamber of Birth with only Feather. It's based on how much time you spend near the top of the pillar, so you need to delay your second jump a bit.
+
+## Dimensional Corridor
+### Tiamat's children without Helmet
+One of the sub-bosses in Dimensional Corridor is in a room with waterfalls. If you enter the room via the ladder on the right, you can spawn the sub-boss, finish the fight with projectiles, and climb back up the ladder to leave. See the [Combat Strategies](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Combat-Strategies#kulullu-no-helmet) page for more details.
+
+## Accessing Areas
 ### Tower of the Goddess without Bronze Mirror
 You may be expected to use Gate of Time to access Tower of the Goddess for the first time.
 
@@ -68,16 +78,5 @@ For the upper left entrance, you appear behind the statue but can jump out of it
 ### Tower of the Goddess from behind a statue
 With backside doors or one-way transitions randomized, it's possible to enter Tower of the Goddess from behind one of the goddess statues. The one with the shield doesn't move unless you enter from the Tower of the Goddess side, but the one blocking the up-ladder will disappear if you have the Plane Model. The one on the left which normally leads to Tower of Ruin, however, will disappear permanently if you enter from that side, with or without Plane Model, as it does in the base game.
 
-## Chamber of Birth
-### Woman Statue chest with Feather
-[Video link](https://clips.twitch.tv/CoweringPluckyPrariedogPeoplesChamp)
-
-You can knock over the pillar in Chamber of Birth with only Feather. It's based on how much time you spend near the top of the pillar, so you need to delay your second jump a bit.
-
-## Dimensional Corridor
-### Tiamat's children without Helmet
-One of the sub-bosses in Dimensional Corridor is in a room with waterfalls. If you enter the room via the ladder on the right, you can spawn the sub-boss, finish the fight with projectiles, and climb back up the ladder to leave. See the [Combat Strategies](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Combat-Strategies#kulullu-no-helmet) page for more details.
-
-## Gate of Time
 ### Gate of Time in reverse
 If using randomized transitions between areas, it's possible to enter Chamber of Extinction via Gate of Time. The door back into Gate of Time is initially closed, but you can open it from the other side as usual.

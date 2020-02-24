@@ -25,6 +25,12 @@ With Grapple Claw but no Hermes' Boots, you can get far enough up in the Axe roo
 ### Spring in the Sky without Scalesphere
 Since the non-randomized game places Scalesphere inside Spring in the Sky, the randomizer does not consider it to be required for swimming through water if you have enough HP to do so without.
 
+### Ice Cape chest without Ice Cape
+Even if your settings require Ice Cape to enter lava, you can still be expected to open the chest right of the Inferno Cavern grail tablet that normally contains the Ice Cape. No Sacred Orbs are required.
+
+### Bronze Mirror chest without Flare Gun
+Even if your settings require Flare Gun for Chamber of Extinction, you can still be expected to enter the first room of Chamber of Extinction via the lower entrance and hit the Bronze Mirror block to open the chest. The original game tells you how to do this in the dark, so the decision was made to preserve that with randomizer logic.
+
 ### Tiamat's children without Helmet
 One of the minibosses in Dimensional Corridor is in a room with waterfalls. If you enter the room via the ladder on the right, you can spawn the miniboss, finish the fight with projectiles, and climb back up the ladder to leave. See the [Combat Strategies](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Combat-Strategies#kulullu-no-helmet) page for more details.
 

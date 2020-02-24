@@ -13,6 +13,9 @@ You can knock over the pillar in Chamber of Birth with only Feather. It's based 
 
 You can reach Pazuzu with Feather but no Grapple Claw if you time the cycles correctly.
 
+### Pazuzu with Lamp of Time
+You can also stop time to prevent the flame jets from interrupting you on the way down to Pazuzu's room. 
+
 ### Axe with Feather
 You can reach the boulder in the Axe room with Feather but no Hermes' Boots. Jumping into the walls lets you regain control over your direction, so you can move forward and continue gaining height.
 

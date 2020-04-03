@@ -38,6 +38,8 @@ The best whip and shield are always the ones you keep. You won't lose your Flail
 ### Ammo logic
 If you can't reach a shop to purchase ammo for your subweapon, the randomizer will not expect you to be able to use that subweapon. The exception to this is if you can bring an attack fairy and have it use a subweapon for you, but this is not a common requirement.
 
+Due to the high price for Pistol Ammo, the randomizer will not expect you to purchase it before you have access to fairies, unless it was your starting weapon or you are playing with main weapons removed (both of which will reduce the price to 0).
+
 ### Reciting mantras
 All mantra tablets can spawn as soon as you've spoken to Philosopher Giltoriyo of Spring in the Sky. For VIY, the snake statue becomes breakable, and placing a weight on the pedestal behind it will unlock the mantra tablet as usual. You'll still need to learn La-Mulanese before you can read the tablets. Mantras can be recited in any order, so you can get an early start on mantras if you find the necessary items.
 

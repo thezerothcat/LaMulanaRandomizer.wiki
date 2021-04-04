@@ -61,6 +61,8 @@ If enabled, the randomizer may expect you to use raindrop:
 * To enter Shrine of the Mother from Endless Corridor without reading the tablet and fighting the minibosses
 * To reach the screen containing the Katana weapon case from the room left of the Dimensional Corridor entrance
 * To escape to the Surface without the Holy Grail
+* To go from the fifth floor of Endless Corridor to the first (on the screen that has a hole in the floor during the escape sequence)
+* To go from the part of Chamber of Extinction where you read the MU mantra tablet to the screen where you use the Pochette Key to unlock Palenque's ankh
 
 ### Ice Raindrop
 Requires: Grapple Claw

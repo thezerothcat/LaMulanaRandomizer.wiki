@@ -23,6 +23,8 @@ NPCs which are currently not randomized:
 * Priest Triton (NPC in Palenque's room)
 * 8bit Fairy
 
+***
+
 For reference, a list of NPCs by area as recognized by the randomizer:
 # Surface
 * Xelpud (not randomized)

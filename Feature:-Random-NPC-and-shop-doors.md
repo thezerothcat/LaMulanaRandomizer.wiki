@@ -2,7 +2,7 @@ With this option, some doors which normally contain shops may have other NPCs in
 
 If you find a stone statue inside any NPC door, you will need to return to that door with the Philosopher's Ocarina in order to speak to the philosopher you've found.
 
-The dev room locations will empty until you equip the software combo (miracle.exe + mirai.exe).
+The dev room locations will be empty until you equip the software combo (miracle.exe + mirai.exe).
 
 Both versions of Mr. Fishman's shop are random, and can contain completely unrelated NPCs.
 

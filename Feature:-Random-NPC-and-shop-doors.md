@@ -24,6 +24,9 @@ NPCs which are currently not randomized:
 * Priest Alest (NPC who gives Mini Doll)
 * Priest Triton (NPC in Palenque's room)
 * 8bit Fairy
+* all doors related to Hell Temple unlock quest
+* all doors in Hell Temple, except for Dracuet's shop if it's been randomized
+
 
 ***
 
@@ -101,4 +104,5 @@ For reference, a list of NPCs by area as recognized by the randomizer:
 # Gate of Time (Guidance)
 * 8bit Fairy (not randomized)
 # Hell Temple
-* Tailor Dracuet
+* Tailor Dracuet (shop)
+* other NPC doors not randomized

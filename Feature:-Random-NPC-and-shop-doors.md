@@ -6,6 +6,8 @@ The dev room locations will be empty until you equip the software combo (miracle
 
 Both versions of Mr. Fishman's shop are random, and can contain completely unrelated NPCs.
 
+Big Brother's shop is not random, but Little Brother's is. You'll have to find him in his new location and make the usual 3 purchases in order to unlock Big Brother's shop.
+
 Note that this feature is a work in progress. Some NPCs are still not randomized, but there are plans to include more of them in a future release.
 
 NPCs which are currently not randomized:

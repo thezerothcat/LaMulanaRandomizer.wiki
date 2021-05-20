@@ -44,6 +44,13 @@ The shop names are, unfortunately, not very friendly; the shops in Temple of the
 
 A future update may eventually provide an alternate naming scheme for shops, but at this time, using the existing names is the only option.
 
+### NPC doors
+> NPC: Modro=Philosopher Fobos
+
+The randomizer allows specifying which NPCs (conversation or shop) can be found at a door. The above example would put Fobos inside Modro's tent on the Surface.
+
+NPC names match what gets recorded by TextTrax software.
+
 ### Determining Starting Items
 > Weapon: Axe
 

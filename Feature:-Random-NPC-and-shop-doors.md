@@ -6,19 +6,15 @@ The dev room locations will be empty until you equip the software combo (miracle
 
 Both versions of Mr. Fishman's shop are random, and can contain completely unrelated NPCs.
 
-Big Brother's shop is not random, but Little Brother's is. You'll have to find him in his new location and make the usual 3 purchases in order to unlock Big Brother's shop.
+To make the Big Brother shop door appear, you'll have to find Little Brother somewhere in the ruins and make the usual 3 purchases. The door may contain a different NPC.
 
 Note that this feature is a work in progress. Some NPCs are still not randomized, but there are plans to include more of them in a future release.
 
 NPCs which are currently not randomized:
 * Xelpud
 * Mulbruk
-* The Fairy Queen
-* Philosopher Fobos
 * Stray fairy
 * Nebur
-* Yiear Kungfu (big brother shop)
-* Giant Mopiran (Graveyard of the Giants shop)
 * Former Mekuri Master
 * Mr. Slushfund
 * Priest Alest (NPC who gives Mini Doll)
@@ -66,12 +62,12 @@ For reference, a list of NPCs by area as recognized by the randomizer:
 * Operator Combaker
 # Twin Labyrinths
 * Yiegah Kungfu
-* Yiear Kungfu (not randomized)
+* Yiear Kungfu
 * Arrogant Sturdy Snake
 * Arrogant Metagear
 * Priest Jaguarfiv
 # Endless Corridor
-* The Fairy Queen (not randomized)
+* The Fairy Queen
 * Affected Knimare
 # Gate of Illusion
 * Mr. Slushfund (not randomized)
@@ -81,7 +77,7 @@ For reference, a list of NPCs by area as recognized by the randomizer:
 * Mover Athleland
 # Graveyard of the Giants
 * Giant Thexde
-* Giant Mopiran (not randomized)
+* Giant Mopiran
 # Temple of Moonlight
 * Philosopher Alsedana
 * Samieru
@@ -98,7 +94,7 @@ For reference, a list of NPCs by area as recognized by the randomizer:
 * Priest Ashgine
 * Mud Man Qubert
 # Dimensional Corridor
-* Philosopher Fobos (not randomized)
+* Philosopher Fobos
 # Gate of Time (Surface)
 * 8bit Elder
 # Gate of Time (Guidance)

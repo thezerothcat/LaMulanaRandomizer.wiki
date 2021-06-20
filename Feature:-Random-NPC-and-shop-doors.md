@@ -18,7 +18,6 @@ NPCs which are currently not randomized:
 * Former Mekuri Master
 * Mr. Slushfund
 * Priest Alest (NPC who gives Mini Doll)
-* Priest Triton (NPC in Palenque's room)
 * 8bit Fairy
 * all doors related to Hell Temple unlock quest
 * all doors in Hell Temple, except for Dracuet's shop if the option to randomize it is enabled
@@ -58,7 +57,7 @@ For reference, a list of NPCs by area as recognized by the randomizer:
 * Hot-blooded Nemesistwo
 # Chamber of Extinction
 * Priest Aramo
-* Priest Triton (not randomized)
+* Priest Triton
 * Operator Combaker
 # Twin Labyrinths
 * Yiegah Kungfu

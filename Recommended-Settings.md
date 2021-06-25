@@ -52,10 +52,16 @@ This just shuffles the 4 cursed chests so they can be on any chest in the game.
 ## Randomize Dracuet's shop
 Only enable this if you're prepared to check the Hell Temple shop for required items.
 
+## Randomize NPC/shop doors
+With this on, Little Brother might decide to set up shop in Xelpud's tent, or you might find Philosopher Fobos in Palenque's room. This setting is a bit more complicated; [this page](https://github.com/thezerothcat/LaMulanaRandomizer/wiki/Feature:-Random-NPC-and-shop-doors) has details.
+
+## Randomize seals
+Every seal in the game is shuffled independently. This means it's not guaranteed that all four seals will be required for the Mother ankh.
+
 # Locations tab
 Settings to change the way you navigate through the ruins.
 * Randomize non-boss doors and Randomize one-way transitions allows a lot more variety. The option to leave them disabled may eventually be removed.
-* Random starting location is still fairly limited, with more locations to be added in a future release. Some starting locations may only be available with random transitions, due to limitations with the original layout.
+* Some starting locations may only be available with with random transitions, due to limitations with the original layout.
 
 # Randomization logic tab
 Probably one of the most important tabs to look at. Preferred logic tends to vary quite a bit.
@@ -103,6 +109,9 @@ This is all personal preference.
 ## Random item and chest graphics
 * Chest graphics are randomized instead of based on their contents.
 * Some items may have a different appearance until you collect them.
+## Disable screenshake effect during the escape sequence
+* Turn it on if you don't like the screenshake or are concerned about long escape sequences
+
 # Gameplay changes tab
 Changes to how the game works.
 ## Convenience changes
@@ -116,7 +125,7 @@ Turn this on if you'd rather find a 9th Ankh Jewel than recite the 8 mantras req
 # Removed items tab
 Remove specific or random items.
 ## Map
-Replaces maps in chests with 10 coins or a weight.
+Replaces maps with 10 coins (random chance, for chests only) or a weight.
 ## Main Weapons
 Forces a subweapon-only playthrough. All subweapons cost 0g to refill ammo, and specific ones may be required for some bosses.
 ## Spaulder

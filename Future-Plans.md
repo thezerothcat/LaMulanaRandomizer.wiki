@@ -1,7 +1,20 @@
 There are a lot of things I'd like to add to the randomizer. No guarantees as to if/when any of them will happen, but people asking "When will X be randomized?" may be interested.
 
-Things being worked on right now:
-* Random starting location
+Things of current interest (no particular order or timeline):
+* Random NPCs: Former Mekuri Master, Mulbruk
+* Logic updates: general changes/improvements, expanded glitch logic
+* NPC spoiler logs/spoiler log improvements
+* If possible, making Talisman and Diary activate Xelpud conversations without affecting your inventory (to help mitigate the issue of overwriting Mulana Talisman)
+* Allowing warps to Gate of Time grail tablets
+* Gate of Time backside door behavior
+* Random NPCs change: dev room combos affect 3 random doors instead of vanilla location
+* Reduced number of bosses required to transform true shrine (need to consolidate flags used by randomizer first)
+* Random starting locations: Shrine of the Mother, Dimensional Corridor, other parts of Gate of Time?
+
+Side projects:
+* Fools 2022 special build
+* Possibility of Halloween 2021 or Christmas 2021, currently undecided if either will happen
+* Modernizing of old holiday modes
 
 Things that might happen someday, but probably not any time soon:
 * Race-related updates, convenient seed-sharing 
@@ -10,11 +23,6 @@ Things that might happen someday, but probably not any time soon:
 * Boss-specific ankh jewels
 * Configuration to restrict which random items can/can't be removed
 * Expansion of damage-boost settings/logic
-* More glitch options
-* Setting(s) to speed up playthroughs (maybe forcing coins/maps to the top of Gate of Time or giving Maternity Statue instead of Woman Statue)
-* Randomizing random NPC conversation doors with shops
-* Ability for coins to be placed where floating items are (spawning a chest instead)
-* Ability for removed items to be at NPC locations (causing the NPC to not give you anything)
 * Limited enemy randomization (subject to graphics limitations)
 
 Things that probably won't be added for a while, if ever:
@@ -25,7 +33,3 @@ Things that probably won't be added for a while, if ever:
 * Random medicine (the more interesting part is already available in plando)
 * Random Maternity Statue (it'd just be another case of Talisman/Diary/Mulana Talisman, except that the Maternity Statue does everything the Woman Statue can do plus a couple of extras)
 * Random graphics (graphics mods are already possible and compatible with randomizer)
-
-Some QoL improvements that should be made:
-* Extra bomb ammo available somewhere (maybe adding a pot on the Surface?)
-* Respawning money pot on the surface, as a failsafe if there's a seed that requires too much money

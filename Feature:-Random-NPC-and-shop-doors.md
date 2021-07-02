@@ -11,13 +11,8 @@ To make the Big Brother shop door appear, you'll have to find Little Brother som
 Note that this feature is a work in progress. Some NPCs are still not randomized, but there are plans to include more of them in a future release.
 
 NPCs which are currently not randomized:
-* Xelpud
 * Mulbruk
 * Stray fairy
-* Nebur
-* Former Mekuri Master
-* Mr. Slushfund
-* Priest Alest (NPC who gives Mini Doll)
 * 8bit Fairy
 * all doors related to Hell Temple unlock quest
 * all doors in Hell Temple, except for Dracuet's shop if the option to randomize it is enabled
@@ -27,9 +22,9 @@ NPCs which are currently not randomized:
 
 For reference, a list of NPCs by area as recognized by the randomizer:
 # Surface
-* Xelpud (not randomized)
-* Former Mekuri Master (not randomized)
-* Nebur (not randomized)
+* Xelpud
+* Former Mekuri Master
+* Nebur
 * Sidro
 * Modro
 * Hiner
@@ -69,8 +64,8 @@ For reference, a list of NPCs by area as recognized by the randomizer:
 * The Fairy Queen
 * Affected Knimare
 # Gate of Illusion
-* Mr. Slushfund (not randomized)
-* Priest Alest (not randomized)
+* Mr. Slushfund
+* Priest Alest
 * Stray Fairy (not randomized)
 * duplex
 * Mover Athleland

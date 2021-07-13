@@ -8,6 +8,7 @@ Things of current interest (no particular order or timeline):
 * Gate of Time backside door behavior
 * Random NPCs change: dev room combos affect 3 random doors instead of vanilla location
 * Reduced number of bosses required to transform true shrine (need to consolidate flags used by randomizer first)
+* Expanded configuration of allowed starting weapons/locations
 
 Side projects:
 * Fools 2022 special build

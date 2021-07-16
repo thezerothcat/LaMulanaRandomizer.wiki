@@ -84,6 +84,8 @@ Requires: Hermes' Boots
 
 If enabled, the randomizer may expect you to use object zip:
 * To access the Chamber of Birth grail point using the pot left of the ladder
+* To zip up the one-way door in Gate of Illusion on the Eden screen and unlock the ladder leading up to the room with the elevator
+* To zip up the one-way door in Gate of Illusion on the screen with the upside-down door to reach the upper portion (requires Feather for alignment; use the pot near the down-ladder)
 
 ### Screen Mash
 Requires: Hermes' Boots, Grapple Claw

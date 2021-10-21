@@ -9,6 +9,7 @@ Download link: https://github.com/thezerothcat/LaMulanaRandomizer/releases/downl
 "Is this even randomized?" As it turns out, the answer is yes. Includes some unique challenges not present in other versions, and uses modded graphics for best effect. A special release of the auto-tracker was provided to accompany the graphics mods.
 
 Download link: https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/FOOL2020/randomizer-Fools2020-stable.jar
+
 Tracker download link: https://github.com/thezerothcat/LMRItemTracker/releases/download/FOOL2020/LMRItemTracker-FOOL2020.zip
 
 # Halloween 2019
@@ -17,6 +18,7 @@ Put on your costume and go trick or treating in the ruins, which are full of Hal
 If you're feeling a bit less brave, you can complete the normal run, generate a seed with Hell Temple enabled, and use your save file to try it out, since you should have all the needed items by then.
 
 Download link: https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/HALLOWEEN/randomizer-HALLOWEEN.jar
+
 Tracker download link: https://github.com/thezerothcat/LMRItemTracker/releases/download/HALLOWEEN/LMRItemTracker-HALLOWEEN.zip
 
 # Fools 2019

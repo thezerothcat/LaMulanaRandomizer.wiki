@@ -10,8 +10,9 @@ The dev room locations will be empty until you equip the software combo (miracle
 
 Both versions of Mr. Fishman's shop are random, and can contain completely unrelated NPCs.
 
+The NPC at Mulbruk's door will tell you their name prior to waking them up, so you can decide if it's worth returning to speak with them later.
+
 NPCs which are currently not randomized:
-* Mulbruk
 * Stray fairy
 * 8bit Fairy
 * all doors related to Hell Temple unlock quest
@@ -36,7 +37,7 @@ For reference, a list of NPCs by area as recognized by the randomizer:
 * Priest Xanado
 * Greedy Charlie
 # Temple of the Sun
-* Mulbruk (not randomized)
+* Mulbruk
 * Priest Madomono
 * Shalom III
 * Usas VI

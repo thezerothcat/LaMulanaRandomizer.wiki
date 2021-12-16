@@ -2,6 +2,8 @@
 
 By creating a file called custom-placement.txt in the folder where you run the randomizer jar, you can specify some item placement details for the randomizer.
 
+For easier usage, [a template file has been created](https://github.com/thezerothcat/LaMulanaRandomizer/blob/master/misc/custom-placement.txt) with everything placed in its original location and then disabled. The file should have additional comments for clarification if needed.
+
 ### Placing Items
 > Map (Surface)=Pepper
 

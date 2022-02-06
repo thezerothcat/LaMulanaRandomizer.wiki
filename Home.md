@@ -1,5 +1,5 @@
 # La-Mulana Randomizer
-* [Latest release (Java 11+)](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/2.31.0/randomizer-2.31.0.jar)
+* [Latest release (Java 11+)](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/2.32.0/randomizer-2.32.0.jar)
 
 Release details/most recent: https://github.com/thezerothcat/LaMulanaRandomizer/releases
 

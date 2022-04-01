@@ -1,7 +1,7 @@
 The randomizer has had a few releases for special occasions such as April Fools Day or Halloween, which may contain features not available in a typical randomized playthrough. Note that some of these are outdated, and may lack newer features such as boss checkpoints.
 
 # Halloween 2021
-An unusually _cursed_ playthrough, and more heavily modded than prior releases, with custom traps and other changes.
+An unusually _cursed_ playthrough, and more heavily modded than prior releases, with custom traps and other changes. Gather candy in the ruins once more!
 
 Warning: There were some reports of unusually slow generation times, so you may want to generate ahead of time.
 

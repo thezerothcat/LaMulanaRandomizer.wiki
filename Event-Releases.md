@@ -1,5 +1,14 @@
 The randomizer has had a few releases for special occasions such as April Fools Day or Halloween, which may contain features not available in a typical randomized playthrough. Note that some of these are outdated, and may lack newer features such as boss checkpoints.
 
+# Halloween 2021
+An unusually cursed playthrough, and more heavily modded than prior releases, with custom traps and other changes.
+
+Warning: There were some reports of unusually slow generation times, so you may want to generate ahead of time.
+
+[Download link](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/HALLOWEEN2021/randomizer-HALLOWEEN2021.jar)
+
+[Tracker download link](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/HALLOWEEN2021/randomizer-HALLOWEEN2021.jar)
+
 # Fools 2021
 A varied collection of pranks, introducing seal randomization, limited NPC randomization, and one other feature-to-be. Make sure to Restore files after you've finished to avoid some lingering changes.
 

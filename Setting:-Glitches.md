@@ -15,6 +15,7 @@ If enabled, the randomizer may expect you to use lamp glitch:
 * To access the middle part of Gate of Illusion from above by dropping through the floor left of the grail tablet
 * To access the part of Inferno Cavern with Viy's ankh without going through Tower of Ruin
 * To access the lower part of Gate of Illusion from Graveyard of the Giants without Fruit of Eden (if damage boosting is enabled)
+* To access the Surface through Spring in the Sky without fighting Bahamut
 
 ### Cat Pause
 

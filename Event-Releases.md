@@ -9,6 +9,12 @@ Warning: There were some reports of unusually slow generation times, so you may 
 
 [Tracker download link](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/HALLOWEEN2021/randomizer-HALLOWEEN2021.jar)
 
+# Fools 2022
+More of a mod than a randomizer, this has been pulled into a separate project.
+
+[Project link](https://github.com/thezerothcat/LaMulanaFoolsQuest)
+[Releases link](https://github.com/thezerothcat/LaMulanaFoolsQuest/releases)
+
 # Fools 2021
 A varied collection of pranks, introducing seal randomization, limited NPC randomization, and one other feature-to-be. Make sure to Restore files after you've finished to avoid some lingering changes.
 

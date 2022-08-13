@@ -4,6 +4,7 @@ The randomizer has had a few releases for special occasions such as April Fools 
 Not actually a randomizer, this has been released under a separate project. Expect custom puzzles, custom hints, and non-random progression.
 
 [Project link](https://github.com/thezerothcat/LaMulanaFoolsQuest)
+
 [Releases link](https://github.com/thezerothcat/LaMulanaFoolsQuest/releases)
 
 # Halloween 2021

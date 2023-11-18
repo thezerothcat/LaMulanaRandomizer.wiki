@@ -41,6 +41,7 @@ If you're feeling a bit less brave, you can complete the normal run, generate a 
 This year introduced random starting location, with a forced start in Gate of Time's Surface. A number of extra Spaulders were scattered through the ruins as well, and a challenge was offered: complete the game Spaulder-less. A special release of the auto-tracker was provided to keep track of how many times you stumbled upon a Spaulder. (It's **highly** recommended/required to randomize transitions and backside doors, due to a bug that breaks the Dimensional Corridor exit door when they're not random.)
 
 [Download link](https://github.com/thezerothcat/LaMulanaRandomizer/releases/download/FOOL/randomizer-FOOL.jar)
+
 [Tracker download link](https://github.com/thezerothcat/LMRItemTracker/releases/download/FOOL/LMRItemTracker-FOOL.zip)
 
 # Fools 2018

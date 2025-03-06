@@ -43,7 +43,7 @@ I only have so much time I can spend working on this mod, and I'm not really loo
 
 I know there are some neat ideas out there that aren't too much more difficult than a Hidden Egg, and I'm not opposed to putting in a bit of extra effort here and there if I have the time, but if you propose a Puzzle Egg and it doesn't make the cut, or even get a definite yes/no from me for a while, please understand that this is not a reflection on you or your idea.
 
-# Example Requests
+# Example Submissions
 Don't worry too much about getting everything perfect. If you leave something off, I'll most likely just wind up asking for clarification, no harm done. You're welcome to send screenshots of locations, or just try to describe them.
 
 ## Valid

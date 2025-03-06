@@ -61,4 +61,6 @@ Don't worry too much about getting everything perfect. If you leave something of
 # Example Eggs
 Some example eggs can be found here: https://github.com/thezerothcat/LaMulanaRandomizer/tree/easter2025/src/main/resources/lmr/randomizer/graphics/easter
 
+egg_pickup.png is for the inventory/Item Obtained/floating item graphic, the others are just some examples of small eggs that could be placed in the world.
+
 Feel free to copy these and re-color them/design your own. The provided image sizes are 40x40, the size of one tile in the world of La-Mulana, so keep this in mind when deciding how large to make your custom egg. If you make something smaller and the position isn't perfect, I can try to tweak things a bit for you, so don't worry too much about getting things perfect.

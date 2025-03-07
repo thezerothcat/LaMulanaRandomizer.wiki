@@ -1,7 +1,7 @@
 # Announcement
 I've always liked the idea of a La-Mulana Easter mod, and I've finally figured out how I'd like to do it.
 
-Rather than hiding all the Easter eggs myself, I think it'd be fun if everyone from the community had the chance to hide one egg each.
+Rather than hiding all the Easter eggs myself, I think it'd be fun if everyone from the community had the chance to hide some eggs in the ruins.
 
 This could include custom art, such as some pixels of color peeking out of a corner, to be picked up with the Hand Scanner, or custom hints telling someone where and how to find an egg they might not be able to see.
 
@@ -64,3 +64,6 @@ Some example eggs can be found here: https://github.com/thezerothcat/LaMulanaRan
 egg_pickup.png is for the inventory/Item Obtained/floating item graphic, the others are just some examples of small eggs that could be placed in the world.
 
 Feel free to copy these and re-color them/design your own. The provided image sizes are 40x40, the size of one tile in the world of La-Mulana, so keep this in mind when deciding how large to make your custom egg. If you make something smaller and the position isn't perfect, I can try to tweak things a bit for you, so don't worry too much about getting things perfect.
+
+# Multiple Submissions
+I've decided to allow multiple submissions for now, but with the understanding that I may not have time to include all of the ideas submitted. I'll do my best to include at least one egg for each person submitting, and priority will likely go to the types of eggs that are easier for me to add.

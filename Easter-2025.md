@@ -66,4 +66,6 @@ egg_pickup.png is for the inventory/Item Obtained/floating item graphic, the oth
 Feel free to copy these and re-color them/design your own. The provided image sizes are 40x40, the size of one tile in the world of La-Mulana, so keep this in mind when deciding how large to make your custom egg. If you make something smaller and the position isn't perfect, I can try to tweak things a bit for you, so don't worry too much about getting things perfect.
 
 # Multiple Submissions
-I've decided to allow multiple submissions for now, but with the understanding that I may not have time to include all of the ideas submitted. I'll do my best to include at least one egg for each person submitting, and priority will likely go to the types of eggs that are easier for me to add.
+I've decided to allow multiple submissions for now, but with the understanding that I may not have time to include all of the ideas submitted.
+
+I'll prioritize getting one submission per person over repeat submissions, and after that, priority will likely go to the types of eggs that are easier for me to add.

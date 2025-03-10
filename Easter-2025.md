@@ -59,7 +59,7 @@ Don't worry too much about getting everything perfect. If you leave something of
 "Put this custom Chozo Statue art on the ruins entrance screen." (Not a Simple Egg, not a Hidden Egg since it's not an egg graphic, not a Puzzle Egg because no puzzle is proposed.)
 
 # Example Eggs
-Some egg designs can be found here: https://github.com/thezerothcat/LaMulanaRandomizer/tree/easter2025/src/main/resources/lmr/randomizer/graphics/easter
+Some egg designs can be found here: https://github.com/thezerothcat/LaMulanaRandomizer/tree/easter2025/src/main/resources/lmr/randomizer/graphics/easter2025
 
 Feel free to use these as is, or copy them and re-color them/design your own. I'll upload new designs as I get them (at least one person has volunteered to help with art), so check back if you're hoping for some eggs to use.
 

@@ -1,6 +1,4 @@
 # Announcement
-
-
 I've always liked the idea of a La-Mulana Easter mod, and I've finally figured out how I'd like to do it.
 
 Rather than hiding all the Easter eggs myself, I think it'd be fun if everyone from the community had the chance to hide some eggs in the ruins.
